@@ -12,6 +12,7 @@ export interface Question {
   options: QuestionOption[];
   answer: string[];
   knowledgePoint?: string | null;
+  category?: string | null;
   enabled?: boolean;
   createdAt?: number;
   updatedAt?: number;

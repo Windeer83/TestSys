@@ -7,8 +7,10 @@ import { statisticsRouter } from './statistics.js';
 import { adminRouter } from './admin.js';
 import { testRouter } from './test.js';
 import { adminAuthRouter } from './adminAuth.js';
+import { authRouter } from './auth.js';
 
 export const apiRouter = Router();
+apiRouter.use('/auth', authRouter);
 apiRouter.use('/anonymous', anonymousRouter);
 apiRouter.use('/questions', questionRouter);
 apiRouter.use('/practice', practiceRouter);
