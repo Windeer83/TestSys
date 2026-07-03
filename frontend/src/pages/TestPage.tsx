@@ -84,8 +84,8 @@ export default function TestPage() {
       startedAtRef.current = new Date().toISOString();
       setElapsedMs(0);
     } catch (err) {
-      console.error('???????', err);
-      setError('??????????????????????');
+      console.error('测试题加载失败', err);
+      setError('测试题加载失败，请检查后端服务和数据库连接。');
     } finally {
       setLoading(false);
     }
@@ -143,8 +143,8 @@ export default function TestPage() {
       setSummary(res.data.summary);
       setDetails((res.data.details ?? []).map((item: any) => ({ ...item, question: normalizeQuestion(item.question) })));
     } catch (err) {
-      console.error('??????', err);
-      setError('???????????????????');
+      console.error('提交测试失败', err);
+      setError('提交失败，请检查后端服务和数据库连接。');
     } finally {
       setSubmitting(false);
     }
@@ -153,7 +153,7 @@ export default function TestPage() {
   if (loading) {
     return (
       <Layout>
-        <div className="grid min-h-[60vh] place-items-center text-slate-300">???????...</div>
+        <div className="grid min-h-[60vh] place-items-center text-slate-300">正在加载测试题...</div>
       </Layout>
     );
   }
@@ -165,25 +165,25 @@ export default function TestPage() {
       <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <div className="text-sm text-cyan-300">????</div>
-            <h2 className="mt-1 text-3xl font-bold">????</h2>
-            <div className="mt-1 text-sm text-slate-400">????{formatDuration(elapsedMs)}</div>
+            <div className="text-sm text-cyan-300">测试模式</div>
+            <h2 className="mt-1 text-3xl font-bold">模拟测试</h2>
+            <div className="mt-1 text-sm text-slate-400">已用时：{formatDuration(elapsedMs)}</div>
           </div>
           <div className="flex flex-wrap gap-2">
-            <button onClick={loadQuestions} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">????</button>
+            <button onClick={loadQuestions} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">重新抽题</button>
             <button disabled={!questions.length || submitting || submitted} onClick={submit} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">
-              {submitting ? '???...' : submitted ? '???' : '??'}
+              {submitting ? '提交中...' : submitted ? '已提交' : '交卷'}
             </button>
-            <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">????</Link>
+            <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">返回首页</Link>
           </div>
         </div>
 
         <div className="mb-6 grid gap-3 rounded-lg border border-white/10 bg-white/5 p-4 md:grid-cols-5">
-          <Select label="??" value={String(count)} onChange={(value) => setCount(Number(value))} options={COUNT_OPTIONS.map((value) => [String(value), `${value} ?`])} />
-          <Select label="??" value={selectedCategory} onChange={setSelectedCategory} options={[['', '????'], ...categories.map((item) => [item, item] as [string, string])]} />
-          <Select label="???" value={selectedKnowledgePoint} onChange={setSelectedKnowledgePoint} options={[['', '?????'], ...knowledgePoints.map((item) => [item, item] as [string, string])]} />
+          <Select label="题量" value={String(count)} onChange={(value) => setCount(Number(value))} options={COUNT_OPTIONS.map((value) => [String(value), `${value} 题`])} />
+          <Select label="分类" value={selectedCategory} onChange={setSelectedCategory} options={[['', '全部分类'], ...categories.map((item) => [item, item] as [string, string])]} />
+          <Select label="知识点" value={selectedKnowledgePoint} onChange={setSelectedKnowledgePoint} options={[['', '全部知识点'], ...knowledgePoints.map((item) => [item, item] as [string, string])]} />
           <label className="block text-sm text-slate-300 md:col-span-2">
-            <span className="mb-1 block text-slate-400">?????{singleRatio}% / ?????{multipleRatio}%</span>
+            <span className="mb-1 block text-slate-400">单选比例：{singleRatio}% / 多选比例：{multipleRatio}%</span>
             <input className="w-full accent-cyan-400" type="range" min={0} max={100} value={singleRatio} onChange={(event) => setSingleRatio(Number(event.target.value))} />
           </label>
         </div>
@@ -191,10 +191,10 @@ export default function TestPage() {
         {error && <div className="mb-6 rounded-lg border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-rose-200">{error}</div>}
         {summary && (
           <div className="mb-6 grid gap-4 sm:grid-cols-4">
-            <Metric label="???" value={summary.totalCount} />
-            <Metric label="??" value={summary.correctCount} />
-            <Metric label="??" value={summary.wrongCount} />
-            <Metric label="??" value={`${summary.score} ?`} accent />
+            <Metric label="总题数" value={summary.totalCount} />
+            <Metric label="正确" value={summary.correctCount} />
+            <Metric label="错误" value={summary.wrongCount} />
+            <Metric label="得分" value={`${summary.score} 分`} accent />
           </div>
         )}
 
@@ -203,8 +203,8 @@ export default function TestPage() {
             {currentQuestion && (
               <>
                 <div className="mb-3 flex flex-wrap items-center justify-between gap-3 text-sm text-slate-400">
-                  <div>? {currentIndex + 1} / {questions.length} ? ? {currentQuestion.type === 'single' ? '??' : '??'} ? {currentQuestion.knowledgePoint ?? '??????'}</div>
-                  {currentTrace?.judged && <div className={currentTrace.correct ? 'text-emerald-300' : 'text-rose-300'}>{currentTrace.correct ? '??' : '??'}</div>}
+                  <div>第 {currentIndex + 1} / {questions.length} 题 · {currentQuestion.type === 'single' ? '单选' : '多选'} · {currentQuestion.knowledgePoint ?? '未设置知识点'}</div>
+                  {currentTrace?.judged && <div className={currentTrace.correct ? 'text-emerald-300' : 'text-rose-300'}>{currentTrace.correct ? '正确' : '错误'}</div>}
                 </div>
                 <div className="mb-5 whitespace-pre-wrap text-lg leading-8">{currentQuestion.stem}</div>
                 <div className="grid gap-3">
@@ -229,22 +229,22 @@ export default function TestPage() {
                 </div>
                 {(currentTrace?.judged || submitted) && (
                   <div className="mt-4 rounded-lg border border-white/10 bg-slate-950/50 p-4 text-sm text-slate-300">
-                    ?????<span className="font-medium text-emerald-300">{currentQuestion.answer.join(', ')}</span>
+                    正确答案：<span className="font-medium text-emerald-300">{currentQuestion.answer.join(', ')}</span>
                     <span className="mx-2 text-slate-500">/</span>
-                    ?????<span className="font-medium text-cyan-300">{currentSelected.join(', ') || '???'}</span>
+                    你的选择：<span className="font-medium text-cyan-300">{currentSelected.join(', ') || '未选择'}</span>
                   </div>
                 )}
                 <div className="mt-6 flex items-center justify-between gap-3">
-                  <button onClick={() => jumpToQuestion(currentIndex - 1)} disabled={currentIndex === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">???</button>
-                  <button onClick={() => judge(currentQuestion, currentSelected)} disabled={submitted || currentSelected.length === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">??</button>
-                  <button onClick={() => jumpToQuestion(currentIndex + 1)} disabled={currentIndex >= questions.length - 1} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">???</button>
+                  <button onClick={() => jumpToQuestion(currentIndex - 1)} disabled={currentIndex === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">上一题</button>
+                  <button onClick={() => judge(currentQuestion, currentSelected)} disabled={submitted || currentSelected.length === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">判题</button>
+                  <button onClick={() => jumpToQuestion(currentIndex + 1)} disabled={currentIndex >= questions.length - 1} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">下一题</button>
                 </div>
               </>
             )}
           </div>
 
           <div className="rounded-lg border border-white/10 bg-white/5 p-4">
-            <div className="mb-3 flex items-center justify-between text-sm text-slate-400"><span>????</span><span>{previewPage} / {totalPreviewPages}</span></div>
+            <div className="mb-3 flex items-center justify-between text-sm text-slate-400"><span>题目预览</span><span>{previewPage} / {totalPreviewPages}</span></div>
             <select value={previewPage} onChange={(event) => setPreviewPage(Number(event.target.value))} className="mb-4 w-full rounded-lg bg-slate-900 px-4 py-2 text-sm outline-none ring-1 ring-white/10">
               {Array.from({ length: totalPreviewPages }, (_, i) => i + 1).map((page) => <option key={page} value={page}>{(page - 1) * PREVIEW_PAGE_SIZE + 1} - {Math.min(page * PREVIEW_PAGE_SIZE, questions.length)}</option>)}
             </select>
@@ -263,12 +263,12 @@ export default function TestPage() {
 
         {submitted && wrongDetails.length > 0 && (
           <div className="mt-6 rounded-lg border border-white/10 bg-white/5 p-5">
-            <div className="mb-4 text-lg font-semibold">????</div>
+            <div className="mb-4 text-lg font-semibold">本次错题</div>
             <div className="space-y-3">
               {wrongDetails.map((item) => (
                 <div key={item.question.id} className="rounded-lg border border-white/10 bg-slate-950/50 p-4">
-                  <div className="font-medium">{item.question.id} ? {item.question.stem}</div>
-                  <div className="mt-2 text-sm text-slate-300">?????<span className="text-emerald-300">{item.correctAnswer.join(', ')}</span> / ?????<span className="text-cyan-300">{item.userAnswer.join(', ') || '???'}</span></div>
+                  <div className="font-medium">{item.question.id} · {item.question.stem}</div>
+                  <div className="mt-2 text-sm text-slate-300">正确答案：<span className="text-emerald-300">{item.correctAnswer.join(', ')}</span> / 你的选择：<span className="text-cyan-300">{item.userAnswer.join(', ') || '未选择'}</span></div>
                 </div>
               ))}
             </div>

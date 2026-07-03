@@ -71,13 +71,13 @@ function validateQuestion(question: NormalizedQuestion, index: number, seenIds: 
   const errors: string[] = [];
   const optionIds = new Set(question.options.map((option) => option.id));
 
-  if (!question.id) errors.push('???? ID');
-  if (!question.stem) errors.push('????');
-  if (question.options.length < 2) errors.push('???? 2 ???');
-  if (question.answer.length === 0) errors.push('??????');
-  if (question.answer.some((answer) => !optionIds.has(answer))) errors.push('???????? ID');
-  if (question.type === 'single' && question.answer.length !== 1) errors.push('?????? 1 ???');
-  if (question.id && seenIds.has(question.id)) errors.push('??????? ID ??');
+  if (!question.id) errors.push('缺少题目 ID');
+  if (!question.stem) errors.push('缺少题干');
+  if (question.options.length < 2) errors.push('至少需要 2 个选项');
+  if (question.answer.length === 0) errors.push('缺少正确答案');
+  if (question.answer.some((answer) => !optionIds.has(answer))) errors.push('答案必须匹配选项 ID');
+  if (question.type === 'single' && question.answer.length !== 1) errors.push('单选题只能有 1 个答案');
+  if (question.id && seenIds.has(question.id)) errors.push('导入文件内题目 ID 重复');
   if (question.id) seenIds.add(question.id);
 
   return errors.map((message) => ({ index: index + 1, id: question.id || null, message }));
@@ -277,7 +277,7 @@ adminRouter.post('/questions/import', async (req, res) => {
     inserted: created,
     overwritten: updated,
     skipped,
-    message: `??????? ${created.length} ???? ${updated.length} ???? ${skipped.length} ?`,
+    message: `导入完成：新增 ${created.length} 题，覆盖 ${updated.length} 题，跳过 ${skipped.length} 题`,
   });
 });
 

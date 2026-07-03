@@ -83,8 +83,8 @@ export default function PracticePage() {
       setElapsedMs(0);
       localStorage.removeItem(DRAFT_KEY);
     } catch (err) {
-      console.error('??????', err);
-      setError('?????????????????????');
+      console.error('题目加载失败', err);
+      setError('题目加载失败，请检查后端服务和数据库连接。');
     } finally {
       setLoading(false);
     }
@@ -187,15 +187,15 @@ export default function PracticePage() {
       setResult(res.data.summary);
       localStorage.removeItem(DRAFT_KEY);
     } catch (err) {
-      console.error('??????', err);
-      setError('???????????????????');
+      console.error('提交答案失败', err);
+      setError('提交失败，请检查后端服务和数据库连接。');
     }
   };
 
   if (loading) {
     return (
       <Layout>
-        <div className="grid min-h-[60vh] place-items-center text-slate-300">??????...</div>
+        <div className="grid min-h-[60vh] place-items-center text-slate-300">正在加载题目...</div>
       </Layout>
     );
   }
@@ -205,36 +205,36 @@ export default function PracticePage() {
       <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <div className="text-sm text-cyan-300">????</div>
-            <h2 className="mt-1 text-3xl font-bold">????</h2>
-            <div className="mt-1 text-sm text-slate-400">????{formatDuration(elapsedMs)}</div>
+            <div className="text-sm text-cyan-300">练习模式</div>
+            <h2 className="mt-1 text-3xl font-bold">开始刷题</h2>
+            <div className="mt-1 text-sm text-slate-400">已用时：{formatDuration(elapsedMs)}</div>
           </div>
           <div className="flex flex-wrap gap-2">
-            <button onClick={loadQuestions} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">????</button>
+            <button onClick={loadQuestions} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">重新抽题</button>
             <button disabled={!questions.length || submitted} onClick={submit} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">
-              {submitted ? '???' : '????'}
+              {submitted ? '已提交' : '提交练习'}
             </button>
-            <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">????</Link>
+            <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">返回首页</Link>
           </div>
         </div>
 
         <div className="mb-6 grid gap-3 rounded-lg border border-white/10 bg-white/5 p-4 md:grid-cols-5">
-          <Select label="??" value={String(count)} onChange={(value) => setCount(Number(value))} options={COUNT_OPTIONS.map((value) => [String(value), `${value} ?`])} />
-          <Select label="??" value={type} onChange={setType} options={[['all', '??'], ['single', '??'], ['multiple', '??']]} />
-          <Select label="??" value={mode} onChange={(value) => setMode(value as PracticeMode)} options={[['random', '????'], ['wrong', '????'], ['review', '???']]} />
-          <Select label="??" value={selectedCategory} onChange={setSelectedCategory} options={[['', '????'], ...categories.map((item) => [item, item] as [string, string])]} />
-          <Select label="???" value={selectedKnowledgePoint} onChange={setSelectedKnowledgePoint} options={[['', '?????'], ...knowledgePoints.map((item) => [item, item] as [string, string])]} />
+          <Select label="题量" value={String(count)} onChange={(value) => setCount(Number(value))} options={COUNT_OPTIONS.map((value) => [String(value), `${value} 题`])} />
+          <Select label="题型" value={type} onChange={setType} options={[['all', '全部'], ['single', '单选'], ['multiple', '多选']]} />
+          <Select label="专项" value={mode} onChange={(value) => setMode(value as PracticeMode)} options={[['random', '随机练习'], ['wrong', '错题专项'], ['review', '待复习']]} />
+          <Select label="分类" value={selectedCategory} onChange={setSelectedCategory} options={[['', '全部分类'], ...categories.map((item) => [item, item] as [string, string])]} />
+          <Select label="知识点" value={selectedKnowledgePoint} onChange={setSelectedKnowledgePoint} options={[['', '全部知识点'], ...knowledgePoints.map((item) => [item, item] as [string, string])]} />
         </div>
 
         {error && <div className="mb-6 rounded-lg border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-rose-200">{error}</div>}
         {result && (
           <div className="mb-6 rounded-lg border border-emerald-500/30 bg-emerald-500/10 px-4 py-3 text-emerald-200">
-            ?????? {result.totalCount} ???? {result.correctCount} ???? {result.wrongCount} ??
+            本次练习：共 {result.totalCount} 题，正确 {result.correctCount} 题，错误 {result.wrongCount} 题。
           </div>
         )}
 
         {questions.length === 0 ? (
-          <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center text-slate-300">??????????????</div>
+          <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center text-slate-300">当前条件下没有可练习的题目。</div>
         ) : (
           <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
             <div className="rounded-lg border border-white/10 bg-white/5 p-6">
@@ -242,9 +242,9 @@ export default function PracticePage() {
                 <>
                   <div className="mb-3 flex flex-wrap items-center justify-between gap-3 text-sm text-slate-400">
                     <div>
-                      ? {currentIndex + 1} / {questions.length} ? ? {currentQuestion.type === 'single' ? '??' : '??'} ? {currentQuestion.category ?? '???'} ? {currentQuestion.knowledgePoint ?? '??????'}
+                      第 {currentIndex + 1} / {questions.length} 题 · {currentQuestion.type === 'single' ? '单选' : '多选'} · {currentQuestion.category ?? '未分类'} · {currentQuestion.knowledgePoint ?? '未设置知识点'}
                     </div>
-                    {currentTrace?.judged && <div className={currentTrace.correct ? 'text-emerald-300' : 'text-rose-300'}>{currentTrace.correct ? '??' : '??'}</div>}
+                    {currentTrace?.judged && <div className={currentTrace.correct ? 'text-emerald-300' : 'text-rose-300'}>{currentTrace.correct ? '正确' : '错误'}</div>}
                   </div>
                   <div className="mb-5 whitespace-pre-wrap text-lg leading-8">{currentQuestion.stem}</div>
                   <div className="grid gap-3">
@@ -269,22 +269,22 @@ export default function PracticePage() {
                   </div>
                   {(currentTrace?.judged || submitted) && (
                     <div className="mt-4 rounded-lg border border-white/10 bg-slate-950/50 p-4 text-sm text-slate-300">
-                      ?????<span className="font-medium text-emerald-300">{currentQuestion.answer.join(', ')}</span>
+                      正确答案：<span className="font-medium text-emerald-300">{currentQuestion.answer.join(', ')}</span>
                       <span className="mx-2 text-slate-500">/</span>
-                      ?????<span className="font-medium text-cyan-300">{currentSelected.join(', ') || '???'}</span>
+                      你的选择：<span className="font-medium text-cyan-300">{currentSelected.join(', ') || '未选择'}</span>
                     </div>
                   )}
                   <div className="mt-6 flex items-center justify-between gap-3">
-                    <button onClick={() => jumpToQuestion(currentIndex - 1)} disabled={currentIndex === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">???</button>
-                    <button onClick={() => judge(currentQuestion, currentSelected)} disabled={submitted || currentSelected.length === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">??</button>
-                    <button onClick={() => jumpToQuestion(currentIndex + 1)} disabled={currentIndex >= questions.length - 1} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">???</button>
+                    <button onClick={() => jumpToQuestion(currentIndex - 1)} disabled={currentIndex === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">上一题</button>
+                    <button onClick={() => judge(currentQuestion, currentSelected)} disabled={submitted || currentSelected.length === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">判题</button>
+                    <button onClick={() => jumpToQuestion(currentIndex + 1)} disabled={currentIndex >= questions.length - 1} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">下一题</button>
                   </div>
                 </>
               )}
             </div>
 
             <div className="rounded-lg border border-white/10 bg-white/5 p-4">
-              <div className="mb-3 flex items-center justify-between text-sm text-slate-400"><span>????</span><span>{previewPage} / {totalPreviewPages}</span></div>
+              <div className="mb-3 flex items-center justify-between text-sm text-slate-400"><span>题目预览</span><span>{previewPage} / {totalPreviewPages}</span></div>
               <select value={previewPage} onChange={(event) => setPreviewPage(Number(event.target.value))} className="mb-4 w-full rounded-lg bg-slate-900 px-4 py-2 text-sm outline-none ring-1 ring-white/10">
                 {Array.from({ length: totalPreviewPages }, (_, i) => i + 1).map((page) => <option key={page} value={page}>{(page - 1) * PREVIEW_PAGE_SIZE + 1} - {Math.min(page * PREVIEW_PAGE_SIZE, questions.length)}</option>)}
               </select>

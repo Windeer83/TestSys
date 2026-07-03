@@ -36,11 +36,11 @@ authRouter.post('/register', async (req, res) => {
   const anonymousUserId = String(req.body?.anonymousUserId ?? req.header('x-anonymous-user-id') ?? '').trim();
 
   if (!isValidUsername(username)) {
-    return res.status(400).json({ message: '????? 3-32 ???????????????????? @' });
+    return res.status(400).json({ message: '用户名需为 3-32 位，可使用字母、数字、下划线、点、横线或 @' });
   }
 
   if (!isValidPassword(password)) {
-    return res.status(400).json({ message: '?????? 6-128 ?' });
+    return res.status(400).json({ message: '密码长度需为 6-128 位' });
   }
 
   const id = anonymousUserId || `user_${randomUUID()}`;
@@ -70,7 +70,7 @@ authRouter.post('/register', async (req, res) => {
     return res.status(201).json({ token, user: publicUser(user) });
   } catch (error) {
     if (error instanceof Prisma.PrismaClientKnownRequestError && error.code === 'P2002') {
-      return res.status(409).json({ message: '???????' });
+      return res.status(409).json({ message: '用户名已被注册' });
     }
     throw error;
   }
@@ -84,14 +84,14 @@ authRouter.post('/login', async (req, res) => {
 
   if (!limit.allowed) {
     return res.status(429).json({
-      message: '??????????????',
+      message: '登录失败次数过多，请稍后再试',
       retryAfterSeconds: Math.ceil(limit.retryAfterMs / 1000),
     });
   }
 
   const user = await prisma.anonymousUser.findUnique({ where: { username } });
   if (!user?.isRegistered || !verifyPassword(password, user.passwordHash)) {
-    return res.status(401).json({ message: '????????' });
+    return res.status(401).json({ message: '用户名或密码错误' });
   }
 
   resetRateLimit(key);
@@ -111,6 +111,6 @@ authRouter.get('/me', async (req, res) => {
     if (!user?.isRegistered) return res.json({ user: null });
     return res.json({ user: publicUser(user) });
   } catch {
-    return res.status(401).json({ message: '???????????' });
+    return res.status(401).json({ message: '登录已失效，请重新登录' });
   }
 });

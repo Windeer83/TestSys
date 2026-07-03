@@ -10,8 +10,8 @@ export default function StatsPage() {
 
   useEffect(() => {
     api.get('/statistics/summary').then((res) => setSummary(res.data)).catch((err) => {
-      console.error('????????', err);
-      setError('?????????????????????');
+      console.error('学习统计加载失败', err);
+      setError('学习统计加载失败，请检查后端和数据库连接。');
     }).finally(() => setLoading(false));
   }, []);
 
@@ -20,22 +20,22 @@ export default function StatsPage() {
       <section className="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="mb-6 flex items-center justify-between">
           <div>
-            <div className="text-sm text-cyan-300">????</div>
-            <h2 className="mt-1 text-3xl font-bold">??????</h2>
+            <div className="text-sm text-cyan-300">基础统计</div>
+            <h2 className="mt-1 text-3xl font-bold">查看学习进度</h2>
           </div>
-          <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">????</Link>
+          <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">返回首页</Link>
         </div>
 
         {error && <div className="mb-4 rounded-lg border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-rose-200">{error}</div>}
 
         {loading ? (
-          <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center text-slate-300">???...</div>
+          <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center text-slate-300">加载中...</div>
         ) : (
           <div className="grid gap-4 md:grid-cols-4">
-            <Metric label="????" value={summary?.answerCount ?? 0} />
-            <Metric label="????" value={summary?.wrongCount ?? 0} />
-            <Metric label="???" value={summary?.dueWrongCount ?? 0} />
-            <Metric label="?????" value={`${Math.round((summary?.accuracy ?? 0) * 100)}%`} />
+            <Metric label="答题次数" value={summary?.answerCount ?? 0} />
+            <Metric label="错题数量" value={summary?.wrongCount ?? 0} />
+            <Metric label="待复习" value={summary?.dueWrongCount ?? 0} />
+            <Metric label="最近正确率" value={`${Math.round((summary?.accuracy ?? 0) * 100)}%`} />
           </div>
         )}
       </section>

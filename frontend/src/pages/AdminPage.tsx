@@ -33,7 +33,7 @@ const emptyForm: FormState = {
   knowledgePoint: '',
   category: '',
   enabled: true,
-  optionsText: 'A. ??A\nB. ??B',
+  optionsText: 'A. 选项A\nB. 选项B',
   answerText: 'A',
 };
 
@@ -43,7 +43,7 @@ function parseOptions(text: string) {
     .map((line) => line.trim())
     .filter(Boolean)
     .map((line, index) => {
-      const match = line.match(/^([A-Z])[\.\?\s]+(.+)$/i);
+      const match = line.match(/^([A-Z])[\.\、\s]+(.+)$/i);
       if (match) return { id: match[1].toUpperCase(), text: match[2].trim() };
       return { id: String.fromCharCode(65 + index), text: line };
     });
@@ -115,9 +115,9 @@ export default function AdminPage() {
       setPage(res.data.page ?? nextPage);
       setSelectedIds([]);
     } catch (error: any) {
-      console.error('??????', error);
+      console.error('题库加载失败', error);
       if (error?.response?.status === 401) navigate('/admin-login', { replace: true });
-      else setMessage('???????????????');
+      else setMessage('题库加载失败，请检查后端服务。');
     } finally {
       setLoading(false);
     }
@@ -145,9 +145,9 @@ export default function AdminPage() {
 
   const submit = async () => {
     setMessage('');
-    if (!payload.id || !payload.stem) return setMessage('????????');
-    if (payload.options.length < 2) return setMessage('???? 2 ???');
-    if (payload.answer.length === 0) return setMessage('???????');
+    if (!payload.id || !payload.stem) return setMessage('请填写题号和题干');
+    if (payload.options.length < 2) return setMessage('至少需要 2 个选项');
+    if (payload.answer.length === 0) return setMessage('请填写正确答案');
 
     try {
       if (editingId) await api.put(`/admin/questions/${editingId}`, payload);
@@ -156,10 +156,10 @@ export default function AdminPage() {
       setForm(emptyForm);
       setEditingId(null);
       await reload(page);
-      setMessage('????');
+      setMessage('保存成功');
     } catch (error: any) {
-      console.error('??????', error);
-      setMessage(error?.response?.data?.errors?.join('?') ?? error?.response?.data?.message ?? '????');
+      console.error('题目保存失败', error);
+      setMessage(error?.response?.data?.errors?.join('；') ?? error?.response?.data?.message ?? '保存失败');
     }
   };
 
@@ -179,27 +179,27 @@ export default function AdminPage() {
   };
 
   const remove = async (id: string) => {
-    if (!window.confirm(`?????? ${id}??????????????????`)) return;
+    if (!window.confirm(`确认删除题目 ${id}？相关答题记录和错题记录也会被删除。`)) return;
     try {
       await api.delete(`/admin/questions/${id}`);
       await reload(page);
-      setMessage('????');
+      setMessage('删除成功');
     } catch (error) {
-      console.error('??????', error);
-      setMessage('?????????????');
+      console.error('删除题目失败', error);
+      setMessage('删除失败，请检查后端服务。');
     }
   };
 
   const bulkDelete = async () => {
-    if (selectedIds.length === 0) return setMessage('??????????');
-    if (!window.confirm(`?????? ${selectedIds.length} ????????????????????`)) return;
+    if (selectedIds.length === 0) return setMessage('请先选择要删除的题目');
+    if (!window.confirm(`确认批量删除 ${selectedIds.length} 道题？相关答题记录和错题记录也会被删除。`)) return;
     try {
       const res = await api.delete('/admin/questions/bulk', { data: { ids: selectedIds } });
       await reload(page);
-      setMessage(`?????????? ${res.data?.deletedCount ?? selectedIds.length} ?`);
+      setMessage(`批量删除成功，已删除 ${res.data?.deletedCount ?? selectedIds.length} 题`);
     } catch (error) {
-      console.error('??????', error);
-      setMessage('???????????????');
+      console.error('批量删除失败', error);
+      setMessage('批量删除失败，请检查后端服务。');
     }
   };
 
@@ -208,8 +208,8 @@ export default function AdminPage() {
       await api.patch(`/admin/questions/${id}/toggle`);
       await reload(page);
     } catch (error) {
-      console.error('????????', error);
-      setMessage('?????????????');
+      console.error('切换题目状态失败', error);
+      setMessage('操作失败，请检查后端服务。');
     }
   };
 
@@ -224,8 +224,8 @@ export default function AdminPage() {
       a.click();
       URL.revokeObjectURL(url);
     } catch (error) {
-      console.error('??????', error);
-      setMessage('?????????????');
+      console.error('导出题库失败', error);
+      setMessage('导出失败，请检查后端服务。');
     }
   };
 
@@ -241,17 +241,17 @@ export default function AdminPage() {
       setImportPreview(previewRes.data);
 
       if ((previewRes.data.errors ?? []).length > 0) {
-        setMessage('??????????????????');
+        setMessage('导入文件存在格式问题，请先处理错误。');
         return;
       }
 
       const body = Array.isArray(data) ? { questions: data, strategy: importStrategy } : { ...data, strategy: importStrategy };
       const res = await api.post('/admin/questions/import', body);
       await reload(page);
-      setMessage(res.data.message ?? '????');
+      setMessage(res.data.message ?? '导入完成');
     } catch (error: any) {
-      console.error('JSON ????', error);
-      setMessage(error?.response?.data?.message ?? '???????? JSON ?????');
+      console.error('JSON 导入失败', error);
+      setMessage(error?.response?.data?.message ?? '导入失败，请确认 JSON 格式正确。');
     }
   };
 
@@ -260,55 +260,55 @@ export default function AdminPage() {
       <section className="mx-auto max-w-7xl space-y-6 px-4 py-8 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <div className="text-sm text-cyan-300">????</div>
-            <h2 className="mt-1 text-3xl font-bold">?? CRUD ? ???? ? ???</h2>
+            <div className="text-sm text-cyan-300">题库管理</div>
+            <h2 className="mt-1 text-3xl font-bold">题库 CRUD · 导入导出 · 启停用</h2>
           </div>
           <div className="flex gap-2">
-            <button onClick={logout} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">????</button>
-            <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">????</Link>
+            <button onClick={logout} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">退出管理</button>
+            <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">返回首页</Link>
           </div>
         </div>
 
         <div className="grid gap-6 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="space-y-4 rounded-lg border border-white/10 bg-white/5 p-5">
-            <div className="text-lg font-semibold">{editingId ? '????' : '????'}</div>
-            <input className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="?? ID" value={form.id} onChange={(event) => setForm({ ...form, id: event.target.value })} disabled={Boolean(editingId)} />
-            <textarea className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="??" rows={4} value={form.stem} onChange={(event) => setForm({ ...form, stem: event.target.value })} />
+            <div className="text-lg font-semibold">{editingId ? '编辑题目' : '新增题目'}</div>
+            <input className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="题号 ID" value={form.id} onChange={(event) => setForm({ ...form, id: event.target.value })} disabled={Boolean(editingId)} />
+            <textarea className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="题干" rows={4} value={form.stem} onChange={(event) => setForm({ ...form, stem: event.target.value })} />
             <div className="grid gap-3 sm:grid-cols-2">
               <select className="rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" value={form.type} onChange={(event) => setForm({ ...form, type: event.target.value as 'single' | 'multiple' })}>
-                <option value="single">??</option>
-                <option value="multiple">??</option>
+                <option value="single">单选</option>
+                <option value="multiple">多选</option>
               </select>
-              <input className="rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="??" value={form.category} onChange={(event) => setForm({ ...form, category: event.target.value })} />
+              <input className="rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="分类" value={form.category} onChange={(event) => setForm({ ...form, category: event.target.value })} />
             </div>
-            <input className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="???" value={form.knowledgePoint} onChange={(event) => setForm({ ...form, knowledgePoint: event.target.value })} />
-            <textarea className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="?????????? A. xxx" rows={5} value={form.optionsText} onChange={(event) => setForm({ ...form, optionsText: event.target.value })} />
-            <input className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="??????????????? A, C" value={form.answerText} onChange={(event) => setForm({ ...form, answerText: event.target.value })} />
-            <label className="flex items-center gap-2 text-sm text-slate-300"><input type="checkbox" checked={form.enabled} onChange={(event) => setForm({ ...form, enabled: event.target.checked })} /> ??</label>
+            <input className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="知识点" value={form.knowledgePoint} onChange={(event) => setForm({ ...form, knowledgePoint: event.target.value })} />
+            <textarea className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="选项，每行一个，例如 A. xxx" rows={5} value={form.optionsText} onChange={(event) => setForm({ ...form, optionsText: event.target.value })} />
+            <input className="w-full rounded-lg bg-slate-900 px-4 py-3 outline-none ring-1 ring-white/10" placeholder="答案，多个用英文逗号分隔，例如 A, C" value={form.answerText} onChange={(event) => setForm({ ...form, answerText: event.target.value })} />
+            <label className="flex items-center gap-2 text-sm text-slate-300"><input type="checkbox" checked={form.enabled} onChange={(event) => setForm({ ...form, enabled: event.target.checked })} /> 启用</label>
             <div className="flex flex-wrap gap-2">
-              <button onClick={submit} className="rounded-lg bg-cyan-500 px-4 py-2 font-medium text-slate-950 hover:bg-cyan-400">{editingId ? '????' : '????'}</button>
-              <button onClick={() => { setForm(emptyForm); setEditingId(null); setMessage(''); }} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 hover:bg-white/10">??</button>
-              <button onClick={exportData} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 hover:bg-white/10">?? JSON</button>
+              <button onClick={submit} className="rounded-lg bg-cyan-500 px-4 py-2 font-medium text-slate-950 hover:bg-cyan-400">{editingId ? '保存修改' : '创建题目'}</button>
+              <button onClick={() => { setForm(emptyForm); setEditingId(null); setMessage(''); }} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 hover:bg-white/10">清空</button>
+              <button onClick={exportData} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 hover:bg-white/10">导出 JSON</button>
             </div>
 
             <div className="rounded-lg border border-white/10 bg-slate-950/50 p-4">
-              <div className="mb-3 font-medium">?? JSON</div>
+              <div className="mb-3 font-medium">导入 JSON</div>
               <div className="flex flex-wrap gap-2">
                 <select value={importStrategy} onChange={(event) => setImportStrategy(event.target.value as ImportStrategy)} className="rounded-lg bg-slate-900 px-3 py-2 text-sm outline-none ring-1 ring-white/10">
-                  <option value="upsert">????</option>
-                  <option value="skip">????</option>
-                  <option value="createOnly">???</option>
+                  <option value="upsert">有则覆盖</option>
+                  <option value="skip">已有跳过</option>
+                  <option value="createOnly">只新增</option>
                 </select>
                 <label className="cursor-pointer rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">
-                  ???????
+                  选择文件并导入
                   <input type="file" accept="application/json" className="hidden" onChange={(event) => onImport(event.target.files?.[0] ?? null)} />
                 </label>
               </div>
               {importPreview && (
                 <div className="mt-3 space-y-1 text-sm text-slate-300">
-                  <div>??????{importPreview.total} / ???{importPreview.errors?.length ?? 0} / ????{importPreview.existingIds?.length ?? 0}</div>
+                  <div>文件题目数：{importPreview.total} / 错误：{importPreview.errors?.length ?? 0} / 已存在：{importPreview.existingIds?.length ?? 0}</div>
                   {(importPreview.errors ?? []).slice(0, 5).map((item) => (
-                    <div key={`${item.index}-${item.message}`} className="text-amber-300">? {item.index} ? {item.id ? `(${item.id})` : ''}?{item.message}</div>
+                    <div key={`${item.index}-${item.message}`} className="text-amber-300">第 {item.index} 题 {item.id ? `(${item.id})` : ''}：{item.message}</div>
                   ))}
                 </div>
               )}
@@ -318,46 +318,46 @@ export default function AdminPage() {
 
           <div className="rounded-lg border border-white/10 bg-white/5 p-5">
             <div className="mb-4 grid gap-3 md:grid-cols-5">
-              <input className="rounded-lg bg-slate-900 px-3 py-2 text-sm outline-none ring-1 ring-white/10 md:col-span-2" placeholder="???????????" value={keyword} onChange={(event) => setKeyword(event.target.value)} />
+              <input className="rounded-lg bg-slate-900 px-3 py-2 text-sm outline-none ring-1 ring-white/10 md:col-span-2" placeholder="搜索题号、题干、知识点" value={keyword} onChange={(event) => setKeyword(event.target.value)} />
               <select className="rounded-lg bg-slate-900 px-3 py-2 text-sm outline-none ring-1 ring-white/10" value={typeFilter} onChange={(event) => setTypeFilter(event.target.value)}>
-                <option value="">????</option>
-                <option value="single">??</option>
-                <option value="multiple">??</option>
+                <option value="">全部题型</option>
+                <option value="single">单选</option>
+                <option value="multiple">多选</option>
               </select>
               <select className="rounded-lg bg-slate-900 px-3 py-2 text-sm outline-none ring-1 ring-white/10" value={enabledFilter} onChange={(event) => setEnabledFilter(event.target.value)}>
-                <option value="">????</option>
-                <option value="true">??</option>
-                <option value="false">??</option>
+                <option value="">全部状态</option>
+                <option value="true">启用</option>
+                <option value="false">停用</option>
               </select>
-              <button onClick={() => reload(1)} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 hover:bg-cyan-400">??</button>
+              <button onClick={() => reload(1)} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 hover:bg-cyan-400">筛选</button>
               <select className="rounded-lg bg-slate-900 px-3 py-2 text-sm outline-none ring-1 ring-white/10 md:col-span-2" value={categoryFilter} onChange={(event) => setCategoryFilter(event.target.value)}>
-                <option value="">????</option>
+                <option value="">全部分类</option>
                 {categories.map((item) => <option key={item} value={item}>{item}</option>)}
               </select>
               <select className="rounded-lg bg-slate-900 px-3 py-2 text-sm outline-none ring-1 ring-white/10 md:col-span-2" value={knowledgePointFilter} onChange={(event) => setKnowledgePointFilter(event.target.value)}>
-                <option value="">?????</option>
+                <option value="">全部知识点</option>
                 {knowledgePoints.map((item) => <option key={item} value={item}>{item}</option>)}
               </select>
-              <button onClick={() => { setKeyword(''); setTypeFilter(''); setEnabledFilter(''); setKnowledgePointFilter(''); setCategoryFilter(''); setTimeout(() => reload(1), 0); }} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">??</button>
+              <button onClick={() => { setKeyword(''); setTypeFilter(''); setEnabledFilter(''); setKnowledgePointFilter(''); setCategoryFilter(''); setTimeout(() => reload(1), 0); }} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">重置</button>
             </div>
 
             <div className="mb-4 flex flex-wrap items-center justify-between gap-3 text-sm text-slate-400">
-              <span>? {page} / {totalPages} ??? {total} ?</span>
+              <span>第 {page} / {totalPages} 页，共 {total} 题</span>
               <div className="flex flex-wrap gap-2">
                 <label className="flex items-center gap-2 rounded-lg border border-white/10 bg-slate-950/60 px-3 py-2 text-slate-300">
                   <input type="checkbox" checked={allSelectedOnPage} onChange={(event) => setSelectedIds(event.target.checked ? questions.map((q) => q.id) : [])} />
-                  ????
+                  全选本页
                 </label>
                 <button onClick={bulkDelete} disabled={selectedIds.length === 0} className="rounded-lg border border-rose-400/30 bg-rose-500/10 px-3 py-2 text-rose-200 disabled:opacity-50">
-                  ???? {selectedIds.length ? `(${selectedIds.length})` : ''}
+                  批量删除 {selectedIds.length ? `(${selectedIds.length})` : ''}
                 </button>
               </div>
             </div>
 
             {loading ? (
-              <div className="py-12 text-center text-slate-400">???...</div>
+              <div className="py-12 text-center text-slate-400">加载中...</div>
             ) : questions.length === 0 ? (
-              <div className="py-12 text-center text-slate-400">????????</div>
+              <div className="py-12 text-center text-slate-400">当前没有题目数据</div>
             ) : (
               <div className="space-y-3">
                 {questions.map((q) => (
@@ -366,14 +366,14 @@ export default function AdminPage() {
                       <div className="flex min-w-0 items-start gap-3">
                         <input type="checkbox" checked={selectedIds.includes(q.id)} onChange={(event) => setSelectedIds((prev) => event.target.checked ? [...new Set([...prev, q.id])] : prev.filter((id) => id !== q.id))} className="mt-1" />
                         <div className="min-w-0">
-                          <div className="break-words font-semibold">{q.id} ? {q.stem}</div>
-                          <div className="mt-1 text-xs text-slate-400">{q.type === 'single' ? '??' : '??'} ? {q.enabled ? '??' : '??'} ? {q.category ?? '???'} ? {q.knowledgePoint ?? '??????'}</div>
+                          <div className="break-words font-semibold">{q.id} · {q.stem}</div>
+                          <div className="mt-1 text-xs text-slate-400">{q.type === 'single' ? '单选' : '多选'} · {q.enabled ? '启用' : '停用'} · {q.category ?? '未分类'} · {q.knowledgePoint ?? '未设置知识点'}</div>
                         </div>
                       </div>
                       <div className="flex flex-wrap gap-2 text-sm">
-                        <button onClick={() => edit(q)} className="rounded-lg bg-cyan-500 px-3 py-1.5 text-slate-950 hover:bg-cyan-400">??</button>
-                        <button onClick={() => toggle(q.id)} className="rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 hover:bg-white/10">{q.enabled ? '??' : '??'}</button>
-                        <button onClick={() => remove(q.id)} className="rounded-lg border border-rose-400/30 bg-rose-500/10 px-3 py-1.5 text-rose-200 hover:bg-rose-500/20">??</button>
+                        <button onClick={() => edit(q)} className="rounded-lg bg-cyan-500 px-3 py-1.5 text-slate-950 hover:bg-cyan-400">编辑</button>
+                        <button onClick={() => toggle(q.id)} className="rounded-lg border border-white/10 bg-white/5 px-3 py-1.5 hover:bg-white/10">{q.enabled ? '停用' : '启用'}</button>
+                        <button onClick={() => remove(q.id)} className="rounded-lg border border-rose-400/30 bg-rose-500/10 px-3 py-1.5 text-rose-200 hover:bg-rose-500/20">删除</button>
                       </div>
                     </div>
                   </div>
@@ -382,8 +382,8 @@ export default function AdminPage() {
             )}
 
             <div className="mt-6 flex items-center justify-between gap-3">
-              <button disabled={page <= 1} onClick={() => reload(page - 1)} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">???</button>
-              <button disabled={page >= totalPages} onClick={() => reload(page + 1)} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">???</button>
+              <button disabled={page <= 1} onClick={() => reload(page - 1)} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">上一页</button>
+              <button disabled={page >= totalPages} onClick={() => reload(page + 1)} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">下一页</button>
             </div>
           </div>
         </div>

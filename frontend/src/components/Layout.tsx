@@ -4,11 +4,11 @@ import { getAnonymousUserId } from '../utils/anonymousUser';
 import { clearSession, getCurrentUser, type CurrentUser } from '../utils/auth';
 
 const navItems = [
-  { to: '/practice', label: '??' },
-  { to: '/test', label: '??' },
-  { to: '/wrong', label: '??' },
-  { to: '/test-history', label: '??' },
-  { to: '/admin-entry', label: '??' },
+  { to: '/practice', label: '练习' },
+  { to: '/test', label: '测试' },
+  { to: '/wrong', label: '错题' },
+  { to: '/test-history', label: '历史' },
+  { to: '/admin-entry', label: '管理' },
 ];
 
 export default function Layout({ children }: { children: ReactNode }) {
@@ -31,10 +31,10 @@ export default function Layout({ children }: { children: ReactNode }) {
         <div className="mx-auto flex max-w-7xl flex-col gap-4 px-4 py-4 sm:px-6 lg:px-8">
           <div className="flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
             <Link to="/" className="flex items-center gap-3">
-              <div className="grid h-10 w-10 place-items-center rounded-lg bg-cyan-500/15 text-cyan-200 ring-1 ring-cyan-400/30">?</div>
+              <div className="grid h-10 w-10 place-items-center rounded-lg bg-cyan-500/15 text-cyan-200 ring-1 ring-cyan-400/30">题</div>
               <div>
-                <div className="font-semibold">??????</div>
-                <div className="text-xs text-slate-400">?? ? ?? ? ????</div>
+                <div className="font-semibold">在线刷题系统</div>
+                <div className="text-xs text-slate-400">练习 · 测试 · 错题复习</div>
               </div>
             </Link>
 
@@ -54,18 +54,18 @@ export default function Layout({ children }: { children: ReactNode }) {
 
             <div className="flex flex-wrap items-center gap-2 text-sm">
               <div className="rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-slate-300">
-                {user ? `???${user.displayName ?? user.username}` : `???${userId.slice(0, 12)}...`}
+                {user ? `账号：${user.displayName ?? user.username}` : `匿名：${userId.slice(0, 12)}...`}
               </div>
               {user ? (
                 <button
                   onClick={clearSession}
                   className="rounded-lg border border-white/10 bg-white/5 px-3 py-2 text-slate-300 hover:bg-white/10"
                 >
-                  ??
+                  退出
                 </button>
               ) : (
                 <Link to="/login" className="rounded-lg bg-cyan-500 px-3 py-2 font-medium text-slate-950 hover:bg-cyan-400">
-                  ??
+                  登录
                 </Link>
               )}
             </div>

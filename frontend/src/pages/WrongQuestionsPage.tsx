@@ -17,10 +17,10 @@ type QuestionTrace = { judged: boolean; correct: boolean };
 
 const PREVIEW_PAGE_SIZE = 50;
 const statusLabels: Record<WrongStatus, string> = {
-  all: '??',
-  unmastered: '???',
-  reviewing: '???',
-  mastered: '???',
+  all: '全部',
+  unmastered: '未掌握',
+  reviewing: '复习中',
+  mastered: '已掌握',
 };
 
 function normalizeQuestion(question: any): Question {
@@ -62,8 +62,8 @@ export default function WrongQuestionsPage() {
       setPreviewPage(1);
       setSubmitted(false);
     } catch (err) {
-      console.error('???????', err);
-      setError('??????????????????????');
+      console.error('错题本加载失败', err);
+      setError('错题本加载失败，请检查后端接口和数据库连接。');
     } finally {
       setLoading(false);
     }
@@ -107,8 +107,8 @@ export default function WrongQuestionsPage() {
       await api.patch(`/wrong-questions/${id}/status`, { status: nextStatus });
       await loadItems();
     } catch (err) {
-      console.error('????????', err);
-      setError('???????????????');
+      console.error('更新错题状态失败', err);
+      setError('更新错题状态失败，请稍后重试。');
     }
   };
 
@@ -117,8 +117,8 @@ export default function WrongQuestionsPage() {
       await api.delete(`/wrong-questions/${id}`);
       setItems((prev) => prev.filter((item) => item.id !== id));
     } catch (err) {
-      console.error('??????', err);
-      setError('?????????????');
+      console.error('删除错题失败', err);
+      setError('删除错题失败，请稍后重试。');
     }
   };
 
@@ -130,8 +130,8 @@ export default function WrongQuestionsPage() {
       setSubmitted(true);
       await loadItems();
     } catch (err) {
-      console.error('????????', err);
-      setError('???????????????');
+      console.error('错题重做提交失败', err);
+      setError('错题重做提交失败，请稍后重试。');
     }
   };
 
@@ -140,13 +140,13 @@ export default function WrongQuestionsPage() {
       <section className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
         <div className="mb-6 flex flex-col gap-4 lg:flex-row lg:items-end lg:justify-between">
           <div>
-            <div className="text-sm text-cyan-300">???</div>
-            <h2 className="mt-1 text-3xl font-bold">??????</h2>
+            <div className="text-sm text-cyan-300">错题本</div>
+            <h2 className="mt-1 text-3xl font-bold">复盘薄弱题目</h2>
           </div>
           <div className="flex flex-wrap gap-2">
-            <button onClick={submit} disabled={!items.length || submitted} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">????</button>
-            <Link to="/practice" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">???</Link>
-            <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">????</Link>
+            <button onClick={submit} disabled={!items.length || submitted} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">提交重练</button>
+            <Link to="/practice" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">去练习</Link>
+            <Link to="/" className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">返回首页</Link>
           </div>
         </div>
 
@@ -158,23 +158,23 @@ export default function WrongQuestionsPage() {
           ))}
           <label className="ml-auto flex items-center gap-2 text-sm text-slate-300">
             <input type="checkbox" checked={dueOnly} onChange={(event) => setDueOnly(event.target.checked)} />
-            ?????
+            只看待复习
           </label>
         </div>
 
         {error && <div className="mb-4 rounded-lg border border-rose-500/30 bg-rose-500/10 px-4 py-3 text-rose-200">{error}</div>}
         {loading ? (
-          <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center text-slate-300">???...</div>
+          <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center text-slate-300">加载中...</div>
         ) : items.length === 0 ? (
-          <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center text-slate-300">????????????</div>
+          <div className="rounded-lg border border-white/10 bg-white/5 p-8 text-center text-slate-300">当前没有符合条件的错题。</div>
         ) : (
           <div className="grid gap-6 lg:grid-cols-[1fr_320px]">
             <div className="rounded-lg border border-white/10 bg-white/5 p-6">
               {currentQuestion && currentItem && (
                 <>
                   <div className="mb-3 flex flex-wrap items-center justify-between gap-3 text-sm text-slate-400">
-                    <div>?? {currentIndex + 1} / {questions.length} ? {currentQuestion.type === 'single' ? '??' : '??'} ? {statusLabels[currentItem.status]}</div>
-                    <div>? {currentItem.wrongCount} ? / ?? {currentItem.reviewCount} ?</div>
+                    <div>错题 {currentIndex + 1} / {questions.length} · {currentQuestion.type === 'single' ? '单选' : '多选'} · {statusLabels[currentItem.status]}</div>
+                    <div>错 {currentItem.wrongCount} 次 / 复习 {currentItem.reviewCount} 次</div>
                   </div>
                   <div className="mb-5 whitespace-pre-wrap text-lg leading-8">{currentQuestion.stem}</div>
                   <div className="grid gap-3">
@@ -199,27 +199,27 @@ export default function WrongQuestionsPage() {
                   </div>
                   {(currentTrace?.judged || submitted) && (
                     <div className="mt-4 rounded-lg border border-white/10 bg-slate-950/50 p-4 text-sm text-slate-300">
-                      ?????<span className="font-medium text-emerald-300">{currentQuestion.answer.join(', ')}</span>
+                      正确答案：<span className="font-medium text-emerald-300">{currentQuestion.answer.join(', ')}</span>
                       <span className="mx-2 text-slate-500">/</span>
-                      ?????<span className="font-medium text-cyan-300">{currentSelected.join(', ') || '???'}</span>
+                      你的选择：<span className="font-medium text-cyan-300">{currentSelected.join(', ') || '未选择'}</span>
                     </div>
                   )}
                   <div className="mt-6 flex flex-wrap items-center justify-between gap-3">
-                    <button onClick={() => jumpToQuestion(currentIndex - 1)} disabled={currentIndex === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">???</button>
-                    <button onClick={() => judge(currentQuestion, currentSelected)} disabled={submitted || currentSelected.length === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">??</button>
-                    <button onClick={() => jumpToQuestion(currentIndex + 1)} disabled={currentIndex >= questions.length - 1} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">???</button>
+                    <button onClick={() => jumpToQuestion(currentIndex - 1)} disabled={currentIndex === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">上一题</button>
+                    <button onClick={() => judge(currentQuestion, currentSelected)} disabled={submitted || currentSelected.length === 0} className="rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm disabled:opacity-50">判题</button>
+                    <button onClick={() => jumpToQuestion(currentIndex + 1)} disabled={currentIndex >= questions.length - 1} className="rounded-lg bg-cyan-500 px-4 py-2 text-sm font-medium text-slate-950 disabled:opacity-50">下一题</button>
                   </div>
                   <div className="mt-4 flex flex-wrap gap-2">
-                    <button onClick={() => updateStatus(currentItem.id, 'mastered')} className="rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-3 py-2 text-sm text-emerald-200">?????</button>
-                    <button onClick={() => updateStatus(currentItem.id, 'reviewing')} className="rounded-lg border border-cyan-400/30 bg-cyan-500/10 px-3 py-2 text-sm text-cyan-200">????</button>
-                    <button onClick={() => removeWrongItem(currentItem.id)} className="rounded-lg border border-rose-400/30 bg-rose-500/10 px-3 py-2 text-sm text-rose-200">????</button>
+                    <button onClick={() => updateStatus(currentItem.id, 'mastered')} className="rounded-lg border border-emerald-400/30 bg-emerald-500/10 px-3 py-2 text-sm text-emerald-200">标记已掌握</button>
+                    <button onClick={() => updateStatus(currentItem.id, 'reviewing')} className="rounded-lg border border-cyan-400/30 bg-cyan-500/10 px-3 py-2 text-sm text-cyan-200">继续复习</button>
+                    <button onClick={() => removeWrongItem(currentItem.id)} className="rounded-lg border border-rose-400/30 bg-rose-500/10 px-3 py-2 text-sm text-rose-200">删除错题</button>
                   </div>
                 </>
               )}
             </div>
 
             <div className="rounded-lg border border-white/10 bg-white/5 p-4">
-              <div className="mb-3 flex items-center justify-between text-sm text-slate-400"><span>????</span><span>{previewPage} / {totalPreviewPages}</span></div>
+              <div className="mb-3 flex items-center justify-between text-sm text-slate-400"><span>题目预览</span><span>{previewPage} / {totalPreviewPages}</span></div>
               <select value={previewPage} onChange={(event) => setPreviewPage(Number(event.target.value))} className="mb-4 w-full rounded-lg bg-slate-900 px-4 py-2 text-sm outline-none ring-1 ring-white/10">
                 {Array.from({ length: totalPreviewPages }, (_, i) => i + 1).map((page) => <option key={page} value={page}>{(page - 1) * PREVIEW_PAGE_SIZE + 1} - {Math.min(page * PREVIEW_PAGE_SIZE, questions.length)}</option>)}
               </select>
