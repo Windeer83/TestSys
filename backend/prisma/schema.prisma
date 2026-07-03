@@ -1,0 +1,102 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Question {
+  id              String   @id
+  stem            String
+  type            String
+  options         Json
+  answer          Json
+  knowledgePoint  String?
+  enabled         Boolean  @default(true)
+  createdAt       BigInt
+  updatedAt       BigInt
+
+  answerRecords   AnswerRecord[]
+  wrongQuestions  WrongQuestion[]
+}
+
+model AnonymousUser {
+  id           String   @id
+  createdAt    DateTime @default(now())
+  lastActiveAt  DateTime @updatedAt
+
+  answerRecords    AnswerRecord[]
+  wrongQuestions   WrongQuestion[]
+  practiceSessions PracticeSession[]
+  testSessions     TestSession[]
+}
+
+model AnswerRecord {
+  id              String   @id @default(cuid())
+  userId          String
+  questionId      String
+  questionType    String
+  knowledgePoint  String?
+  userAnswer      Json
+  correctAnswer   Json
+  isCorrect       Boolean
+  answeredAt      DateTime @default(now())
+
+  user            AnonymousUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question        Question      @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([questionId])
+}
+
+model WrongQuestion {
+  id              String   @id @default(cuid())
+  userId          String
+  questionId      String
+  wrongCount      Int      @default(1)
+  lastWrongAnswer Json
+  status          String   @default("unmastered")
+  lastWrongAt     DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  user            AnonymousUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+  question        Question      @relation(fields: [questionId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, questionId])
+  @@index([userId])
+}
+
+model PracticeSession {
+  id            String    @id @default(cuid())
+  userId        String
+  mode          String
+  totalCount    Int
+  correctCount  Int
+  wrongCount    Int
+  accuracy      Float
+  startedAt     DateTime  @default(now())
+  endedAt       DateTime?
+
+  user          AnonymousUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
+
+model TestSession {
+  id            String    @id @default(cuid())
+  userId        String
+  totalCount    Int
+  correctCount  Int
+  wrongCount    Int
+  score         Float
+  accuracy      Float
+  startedAt     DateTime  @default(now())
+  endedAt       DateTime?
+  answers       Json
+
+  user          AnonymousUser @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+}
