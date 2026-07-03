@@ -5,7 +5,9 @@
 - [ ] GitHub Actions 已成功推送 `ghcr.io/windeer83/testsys:main`
 - [ ] GHCR 镜像可被 Sealos 拉取
 - [ ] PostgreSQL 已创建
-- [ ] `DATABASE_URL` 包含正确数据库名
+- [ ] `DATABASE_URL` 指向已有 Sealos PostgreSQL
+- [ ] `DB_INIT_MODE=safe`
+- [ ] 没有设置 `DB_INIT_MODE=push`
 - [ ] `ADMIN_PASSWORD` 是强密码
 - [ ] `JWT_SECRET` 是长随机字符串
 - [ ] `CORS_ORIGIN` 已设置为 Sealos 公网域名

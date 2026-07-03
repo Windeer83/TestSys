@@ -62,7 +62,8 @@ npm run dev
 后端参考 [backend/.env.example](backend/.env.example)：
 
 ```env
-DATABASE_URL=postgresql://USER:PASSWORD@HOST:5432/DBNAME
+DATABASE_URL=postgresql://USER:PASSWORD@HOST:5432
+DB_INIT_MODE=safe
 ADMIN_USERNAME=admin
 ADMIN_PASSWORD=replace-with-a-strong-password
 JWT_SECRET=replace-with-a-long-random-secret
@@ -90,16 +91,16 @@ docker build -t testsys .
 docker run --rm -p 3000:3000 --env-file backend/.env testsys
 ```
 
-容器启动时默认会执行：
+容器启动时默认会执行安全初始化 SQL：
 
 ```bash
-npx prisma db push --skip-generate
+npx prisma db execute --file prisma/init.sql --url "$DATABASE_URL"
 ```
 
-用于首次同步数据库表结构。需要关闭时可设置：
+它只会 `CREATE TABLE IF NOT EXISTS`，不会删除 Sealos PostgreSQL 里已有的表或数据。需要关闭时可设置：
 
 ```env
-PRISMA_DB_PUSH=false
+DB_INIT_MODE=none
 ```
 
 ## Sealos 部署
@@ -112,6 +113,13 @@ PRISMA_DB_PUSH=false
 - 端口：`3000`
 - 公网访问：开启
 - 环境变量：复制 `deploy/sealos/env.app.example` 并替换真实值
+
+Sealos PostgreSQL 的 `public` schema 里可能有平台自带表，例如 `postgres_log`。部署时不要使用 `prisma db push`，保持安全初始化模式即可：
+
+```env
+DATABASE_URL=postgresql://postgres:密码@question-database-postgresql.ns-1cqo7ki6.svc:5432
+DB_INIT_MODE=safe
+```
 
 GitHub Actions 会在推送到 `main` 后自动构建并推送 GHCR 镜像。
 
