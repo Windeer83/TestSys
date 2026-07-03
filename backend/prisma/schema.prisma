@@ -14,18 +14,28 @@ model Question {
   options         Json
   answer          Json
   knowledgePoint  String?
+  category        String?
   enabled         Boolean  @default(true)
   createdAt       BigInt
   updatedAt       BigInt
 
   answerRecords   AnswerRecord[]
   wrongQuestions  WrongQuestion[]
+
+  @@index([enabled, type])
+  @@index([knowledgePoint])
+  @@index([category])
 }
 
 model AnonymousUser {
-  id           String   @id
-  createdAt    DateTime @default(now())
-  lastActiveAt  DateTime @updatedAt
+  id             String    @id
+  username       String?   @unique
+  displayName    String?
+  passwordHash   String?
+  isRegistered   Boolean   @default(false)
+  registeredAt   DateTime?
+  createdAt      DateTime  @default(now())
+  lastActiveAt   DateTime  @updatedAt
 
   answerRecords    AnswerRecord[]
   wrongQuestions   WrongQuestion[]
@@ -56,8 +66,11 @@ model WrongQuestion {
   userId          String
   questionId      String
   wrongCount      Int      @default(1)
+  reviewCount     Int      @default(0)
   lastWrongAnswer Json
   status          String   @default("unmastered")
+  masteredAt      DateTime?
+  nextReviewAt    DateTime?
   lastWrongAt     DateTime @default(now())
   updatedAt       DateTime @updatedAt
 
@@ -66,6 +79,8 @@ model WrongQuestion {
 
   @@unique([userId, questionId])
   @@index([userId])
+  @@index([userId, status])
+  @@index([userId, nextReviewAt])
 }
 
 model PracticeSession {
@@ -99,4 +114,17 @@ model TestSession {
   user          AnonymousUser @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@index([userId])
+}
+
+model AuditLog {
+  id          String   @id @default(cuid())
+  actor       String
+  action      String
+  entityType  String
+  entityId    String?
+  detail      Json?
+  createdAt   DateTime @default(now())
+
+  @@index([actor, createdAt])
+  @@index([entityType, entityId])
 }

@@ -1,5 +1,6 @@
 import jwt from 'jsonwebtoken';
 import type { Request, Response, NextFunction } from 'express';
+import { checkRateLimit, resetRateLimit } from './rateLimit.js';
 
 const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'admin';
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD;
@@ -15,6 +16,16 @@ if (!ADMIN_JWT_SECRET) {
 
 export function authenticateAdmin(username: string, password: string) {
   return Boolean(ADMIN_PASSWORD) && username === ADMIN_USERNAME && password === ADMIN_PASSWORD;
+}
+
+export function checkAdminLoginLimit(req: Request, username: string) {
+  const ip = req.ip || req.socket.remoteAddress || 'unknown';
+  return checkRateLimit(`admin:${ip}:${username}`);
+}
+
+export function resetAdminLoginLimit(req: Request, username: string) {
+  const ip = req.ip || req.socket.remoteAddress || 'unknown';
+  resetRateLimit(`admin:${ip}:${username}`);
 }
 
 export function createAdminToken(username: string) {
@@ -38,6 +49,7 @@ export function adminAuthMiddleware(req: Request, res: Response, next: NextFunct
     if (payload.role !== 'admin' || payload.username !== ADMIN_USERNAME) {
       return res.status(401).json({ message: 'Admin authentication required' });
     }
+    (req as Request & { adminUsername?: string }).adminUsername = payload.username;
     next();
   } catch {
     return res.status(401).json({ message: 'Admin authentication required' });

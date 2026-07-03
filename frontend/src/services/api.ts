@@ -1,5 +1,7 @@
 import axios from 'axios';
 import { getAdminToken } from '../utils/adminAuth';
+import { getAnonymousUserId } from '../utils/anonymousUser';
+import { getUserToken } from '../utils/auth';
 
 function resolveBaseURL() {
   const raw = import.meta.env.VITE_API_BASE_URL?.trim();
@@ -16,18 +18,6 @@ function resolveBaseURL() {
   }
 }
 
-function getAnonymousUserId() {
-  const storageKey = 'question_app_anonymous_user_id';
-  let userId = localStorage.getItem(storageKey);
-
-  if (!userId) {
-    userId = crypto.randomUUID();
-    localStorage.setItem(storageKey, userId);
-  }
-
-  return userId;
-}
-
 export const api = axios.create({
   baseURL: resolveBaseURL(),
   timeout: 60000,
@@ -36,6 +26,8 @@ export const api = axios.create({
 api.interceptors.request.use((config) => {
   config.headers = config.headers ?? {};
   config.headers['x-anonymous-user-id'] = getAnonymousUserId();
+  const userToken = getUserToken();
+  if (userToken) config.headers.Authorization = `Bearer ${userToken}`;
   const adminToken = getAdminToken();
   const url = String(config.url ?? '');
   if (adminToken && url.startsWith('/admin')) config.headers['x-admin-token'] = adminToken;

@@ -27,17 +27,6 @@ function normalizeList(value: unknown) {
   return [];
 }
 
-function matchesKnowledgePoint(question: any, points: string[]) {
-  if (!points.length) return true;
-  const kp = String(question.knowledgePoint ?? '').trim().replace(/\s+/g, '');
-  if (!kp) return false;
-  return points.some((point) => {
-    const normalized = String(point ?? '').trim().replace(/\s+/g, '');
-    if (!normalized) return false;
-    return normalized === kp || normalized.includes(kp) || kp.includes(normalized);
-  });
-}
-
 function shuffled<T>(items: T[]) {
   const next = [...items];
   for (let i = next.length - 1; i > 0; i -= 1) {
@@ -59,6 +48,64 @@ function normalizeQuestion(question: any) {
   };
 }
 
+function answerMatches(userAnswer: string[], correctAnswer: string[]) {
+  return JSON.stringify([...userAnswer].sort()) === JSON.stringify([...correctAnswer].sort());
+}
+
+function nextReviewDate(days: number) {
+  return new Date(Date.now() + days * 24 * 60 * 60 * 1000);
+}
+
+async function updateWrongQuestionProgress(input: {
+  userId: string;
+  questionId: string;
+  userAnswer: string[];
+  isCorrect: boolean;
+  answeredAt: Date;
+}) {
+  if (!input.isCorrect) {
+    await prisma.wrongQuestion.upsert({
+      where: { userId_questionId: { userId: input.userId, questionId: input.questionId } },
+      update: {
+        wrongCount: { increment: 1 },
+        lastWrongAnswer: input.userAnswer,
+        status: 'unmastered',
+        masteredAt: null,
+        nextReviewAt: nextReviewDate(1),
+        lastWrongAt: input.answeredAt,
+      },
+      create: {
+        userId: input.userId,
+        questionId: input.questionId,
+        wrongCount: 1,
+        reviewCount: 0,
+        lastWrongAnswer: input.userAnswer,
+        status: 'unmastered',
+        nextReviewAt: nextReviewDate(1),
+        lastWrongAt: input.answeredAt,
+      },
+    });
+    return;
+  }
+
+  const wrongItem = await prisma.wrongQuestion.findUnique({
+    where: { userId_questionId: { userId: input.userId, questionId: input.questionId } },
+  });
+  if (!wrongItem || wrongItem.status === 'mastered') return;
+
+  const reviewCount = wrongItem.reviewCount + 1;
+  const mastered = reviewCount >= 2;
+  await prisma.wrongQuestion.update({
+    where: { id: wrongItem.id },
+    data: {
+      reviewCount,
+      status: mastered ? 'mastered' : 'reviewing',
+      masteredAt: mastered ? input.answeredAt : null,
+      nextReviewAt: mastered ? null : nextReviewDate(3),
+    },
+  });
+}
+
 function analyzeAnswers(answers: any[], questions: any[]) {
   const map = new Map(questions.map((q) => [q.id, q]));
   const records = [] as any[];
@@ -70,8 +117,9 @@ function analyzeAnswers(answers: any[], questions: any[]) {
     if (!question) continue;
     const userAnswer = normalizeList(item.answer);
     const correctAnswer = normalizeList(question.answer);
-    const isCorrect = JSON.stringify([...userAnswer].sort()) === JSON.stringify([...correctAnswer].sort());
-    if (isCorrect) correctCount += 1; else wrongCount += 1;
+    const isCorrect = answerMatches(userAnswer, correctAnswer);
+    if (isCorrect) correctCount += 1;
+    else wrongCount += 1;
     records.push({ question, userAnswer, correctAnswer, isCorrect });
   }
 
@@ -81,14 +129,20 @@ function analyzeAnswers(answers: any[], questions: any[]) {
 testRouter.get('/random', async (req, res) => {
   const count = Math.max(1, Math.min(100, Number(req.query.count ?? 100)));
   const knowledgePoints = normalizeList(req.query.knowledgePoints ?? req.query.knowledgePoint);
+  const categories = normalizeList(req.query.categories ?? req.query.category);
   const singleRatio = Math.max(0, Math.min(100, Number(req.query.singleRatio ?? 50)));
   const multipleRatio = Math.max(0, Math.min(100, Number(req.query.multipleRatio ?? 50)));
   const questions = await prisma.question.findMany({
-    where: { enabled: true },
+    where: {
+      enabled: true,
+      ...(knowledgePoints.length ? { knowledgePoint: { in: knowledgePoints } } : {}),
+      ...(categories.length ? { category: { in: categories } } : {}),
+    },
     orderBy: { createdAt: 'desc' },
+    take: 500,
   });
 
-  const filtered = questions.map(normalizeQuestion).filter((question) => matchesKnowledgePoint(question, knowledgePoints));
+  const filtered = questions.map(normalizeQuestion);
   const singles = filtered.filter((question) => question.type === 'single');
   const multiples = filtered.filter((question) => question.type === 'multiple');
   const totalRatio = Math.max(1, singleRatio + multipleRatio);
@@ -105,9 +159,7 @@ testRouter.get('/random', async (req, res) => {
     selected.push(...remaining.slice(0, count - selected.length).map(serializeQuestion));
   }
 
-  const payload = selected.slice(0, count);
-  console.log('[test/random]', { count, knowledgePoints, singleRatio, multipleRatio, total: payload.length, singles: payload.filter((q) => q.type === 'single').length, multiples: payload.filter((q) => q.type === 'multiple').length });
-  res.json({ questions: payload });
+  res.json({ questions: selected.slice(0, count) });
 });
 
 testRouter.post('/submit', async (req, res) => {
@@ -123,77 +175,73 @@ testRouter.post('/submit', async (req, res) => {
   const score = totalCount > 0 ? Number((accuracy * 100).toFixed(2)) : 0;
   const endedAt = new Date();
 
-  let session: any = null;
-  try {
-    session = await prisma.testSession.create({
-      data: {
+  const session = await prisma.testSession.create({
+    data: {
+      userId,
+      totalCount,
+      correctCount,
+      wrongCount,
+      score,
+      accuracy,
+      startedAt,
+      endedAt,
+      answers,
+    },
+  });
+
+  if (records.length) {
+    await prisma.answerRecord.createMany({
+      data: records.map((record) => ({
         userId,
-        totalCount,
-        correctCount,
-        wrongCount,
-        score,
-        accuracy,
-        startedAt,
-        endedAt,
-        answers,
-      },
-    });
-  } catch (error: any) {
-    console.warn('testSession unavailable, falling back to practiceSession', error?.code ?? error?.message ?? error);
-    session = await prisma.practiceSession.create({
-      data: {
-        userId,
-        mode: 'test',
-        totalCount,
-        correctCount,
-        wrongCount,
-        accuracy,
-        startedAt,
-        endedAt,
-      },
+        questionId: record.question.id,
+        questionType: record.question.type,
+        knowledgePoint: record.question.knowledgePoint,
+        userAnswer: record.userAnswer,
+        correctAnswer: record.correctAnswer,
+        isCorrect: record.isCorrect,
+      })),
     });
   }
 
   for (const record of records) {
-    if (record.isCorrect) continue;
-    await prisma.wrongQuestion.upsert({
-      where: { userId_questionId: { userId, questionId: record.question.id } },
-      update: {
-        wrongCount: { increment: 1 },
-        lastWrongAnswer: record.userAnswer,
-        status: 'unmastered',
-        lastWrongAt: endedAt,
-      },
-      create: {
-        userId,
-        questionId: record.question.id,
-        wrongCount: 1,
-        lastWrongAnswer: record.userAnswer,
-        status: 'unmastered',
-        lastWrongAt: endedAt,
-      },
+    await updateWrongQuestionProgress({
+      userId,
+      questionId: record.question.id,
+      userAnswer: record.userAnswer,
+      isCorrect: record.isCorrect,
+      answeredAt: endedAt,
     });
   }
 
-  res.json({ summary: { totalCount, correctCount, wrongCount, score, accuracy }, session: serializeSession(session) });
+  const details = records.map((record) => ({
+    question: serializeQuestion(record.question),
+    userAnswer: record.userAnswer,
+    correctAnswer: record.correctAnswer,
+    isCorrect: record.isCorrect,
+  }));
+
+  res.json({
+    summary: { totalCount, correctCount, wrongCount, score, accuracy },
+    session: serializeSession(session),
+    details,
+  });
 });
 
 testRouter.get('/history', async (req, res) => {
   const userId = (req as any).anonymousUserId as string;
-  try {
-    const sessions = await prisma.testSession.findMany({
-      where: { userId },
-      orderBy: { startedAt: 'desc' },
-      take: 20,
-    });
-    return res.json({ sessions: sessions.map(serializeSession) });
-  } catch (error: any) {
-    console.warn('testSession unavailable, falling back to practiceSession', error?.code ?? error?.message ?? error);
-    const sessions = await prisma.practiceSession.findMany({
-      where: { userId, mode: 'test' },
-      orderBy: { startedAt: 'desc' },
-      take: 20,
-    });
-    return res.json({ sessions: sessions.map(serializeSession) });
-  }
+  const sessions = await prisma.testSession.findMany({
+    where: { userId },
+    orderBy: { startedAt: 'desc' },
+    take: 20,
+  });
+  return res.json({ sessions: sessions.map(serializeSession) });
+});
+
+testRouter.get('/history/:id', async (req, res) => {
+  const userId = (req as any).anonymousUserId as string;
+  const session = await prisma.testSession.findFirst({
+    where: { id: req.params.id, userId },
+  });
+  if (!session) return res.status(404).json({ message: 'Test session not found' });
+  return res.json({ session: serializeSession(session) });
 });
