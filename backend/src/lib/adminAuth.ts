@@ -38,7 +38,8 @@ export function createAdminToken(username: string) {
 
 export function adminAuthMiddleware(req: Request, res: Response, next: NextFunction) {
   const auth = req.header('authorization') ?? '';
-  const token = auth.startsWith('Bearer ') ? auth.slice(7) : req.header('x-admin-token');
+  const headerToken = req.header('x-admin-token');
+  const token = headerToken || (auth.startsWith('Bearer ') ? auth.slice(7) : '');
   if (!token) return res.status(401).json({ message: 'Admin authentication required' });
 
   try {
