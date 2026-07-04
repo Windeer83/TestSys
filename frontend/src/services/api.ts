@@ -26,10 +26,19 @@ export const api = axios.create({
 api.interceptors.request.use((config) => {
   config.headers = config.headers ?? {};
   config.headers['x-anonymous-user-id'] = getAnonymousUserId();
+  const url = String(config.url ?? '');
+  const isAdminApi = url.startsWith('/admin/');
+
+  if (isAdminApi) {
+    const adminToken = getAdminToken();
+    if (adminToken) {
+      config.headers.Authorization = `Bearer ${adminToken}`;
+      config.headers['x-admin-token'] = adminToken;
+    }
+    return config;
+  }
+
   const userToken = getUserToken();
   if (userToken) config.headers.Authorization = `Bearer ${userToken}`;
-  const adminToken = getAdminToken();
-  const url = String(config.url ?? '');
-  if (adminToken && url.startsWith('/admin')) config.headers['x-admin-token'] = adminToken;
   return config;
 });
