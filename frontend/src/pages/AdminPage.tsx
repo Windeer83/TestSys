@@ -61,6 +61,12 @@ function normalizeQuestion(question: any): Question {
   };
 }
 
+function parseImportQuestions(data: unknown) {
+  if (Array.isArray(data)) return data;
+  if (data && typeof data === 'object' && Array.isArray((data as any).questions)) return (data as any).questions;
+  return [];
+}
+
 export default function AdminPage() {
   const navigate = useNavigate();
   const [questions, setQuestions] = useState<Question[]>([]);
@@ -229,29 +235,40 @@ export default function AdminPage() {
     }
   };
 
-  const onImport = async (file: File | null) => {
-    if (!file) return;
+  const onImportFiles = async (fileList: FileList | null) => {
+    const files = Array.from(fileList ?? []);
+    if (files.length === 0) return;
     setMessage('');
     setImportPreview(null);
 
     try {
-      const text = await file.text();
-      const data = JSON.parse(text);
-      const previewRes = await api.post('/admin/questions/validate-import', data);
+      const questionsToImport: any[] = [];
+
+      for (const file of files) {
+        const text = await file.text();
+        const data = JSON.parse(text);
+        const items = parseImportQuestions(data);
+        if (items.length === 0) {
+          throw new Error(`${file.name} 没有找到可导入的题目数组`);
+        }
+        questionsToImport.push(...items);
+      }
+
+      const importBody = { questions: questionsToImport, strategy: importStrategy };
+      const previewRes = await api.post('/admin/questions/validate-import', importBody);
       setImportPreview(previewRes.data);
 
       if ((previewRes.data.errors ?? []).length > 0) {
-        setMessage('导入文件存在格式问题，请先处理错误。');
+        setMessage(`已读取 ${files.length} 个文件，但存在格式问题，请先处理错误。`);
         return;
       }
 
-      const body = Array.isArray(data) ? { questions: data, strategy: importStrategy } : { ...data, strategy: importStrategy };
-      const res = await api.post('/admin/questions/import', body);
+      const res = await api.post('/admin/questions/import', importBody);
       await reload(page);
-      setMessage(res.data.message ?? '导入完成');
+      setMessage(`${res.data.message ?? '导入完成'}，来源文件 ${files.length} 个。`);
     } catch (error: any) {
       console.error('JSON 导入失败', error);
-      setMessage(error?.response?.data?.message ?? '导入失败，请确认 JSON 格式正确。');
+      setMessage(error?.response?.data?.message ?? error?.message ?? '导入失败，请确认 JSON 格式正确。');
     }
   };
 
@@ -300,8 +317,17 @@ export default function AdminPage() {
                   <option value="createOnly">只新增</option>
                 </select>
                 <label className="cursor-pointer rounded-lg border border-white/10 bg-white/5 px-4 py-2 text-sm hover:bg-white/10">
-                  选择文件并导入
-                  <input type="file" accept="application/json" className="hidden" onChange={(event) => onImport(event.target.files?.[0] ?? null)} />
+                  选择一个或多个文件并导入
+                  <input
+                    type="file"
+                    accept="application/json,.json"
+                    multiple
+                    className="hidden"
+                    onChange={(event) => {
+                      onImportFiles(event.target.files);
+                      event.currentTarget.value = '';
+                    }}
+                  />
                 </label>
               </div>
               {importPreview && (
