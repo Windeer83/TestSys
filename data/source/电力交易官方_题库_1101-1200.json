@@ -1,0 +1,1941 @@
+[
+  {
+    "id": "power-1101",
+    "stem": "道德评价机制仅用于约束不良行为。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1102",
+    "stem": "道德教育的目标是培养公民的社会责任感。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1103",
+    "stem": "职业与劳动的含义相同。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1104",
+    "stem": "社会主义道德体系的指导原则是五爱。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1105",
+    "stem": "电力行业转型升级的方向包括压缩开支。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1106",
+    "stem": "\"求实创新\"中的\"求实\"指追求高速度。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1107",
+    "stem": "电力精神形成于我国电力事业起步阶段。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1108",
+    "stem": "电力职工的责任感体现在电网稳定运行中。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1109",
+    "stem": "电力精神包括\"绿色低碳\"一词。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1110",
+    "stem": "电力行业的职业道德不需要高业务素质。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1111",
+    "stem": "奉献光明指电力职工提供照明服务。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1112",
+    "stem": "追求卓越要求电力职工在安全、效率、服务等方面提升。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1113",
+    "stem": "\"忠诚担当\"要求电力职工优先保护个人利益。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1114",
+    "stem": "电力精神是社会主义核心价值观在电力行业的具体体现。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1115",
+    "stem": "电力行业的健康有序发展对国民经济稳定运行意义重大。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1116",
+    "stem": "职业道德的核心思想是集体主义。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1117",
+    "stem": "劳动精神是职业道德形成和发展的基础。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1118",
+    "stem": "工匠精神强调\"公平公正，光明椅落\"。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1119",
+    "stem": "诚实守信和是职业道德的根本。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1120",
+    "stem": "劳模精神具有政治性、示范性和时代性。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1121",
+    "stem": "\"五爱\"包括爱社会主义。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1122",
+    "stem": "热情服务的终极目的是提升客户满意度。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1123",
+    "stem": "奉献社会是职业道德的最高境界。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1124",
+    "stem": "电力行业的职业道德规范与普通行业完全相同。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1125",
+    "stem": "\"干一行，爱一行\"体现了爱岗敬业的道德要求。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1126",
+    "stem": "\"主动、热情、周到\"属于热情服务的道德要求。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1127",
+    "stem": "工匠精神与创新性无关。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1128",
+    "stem": "\"爱科学\"属于社会主义道德体系的基本要求。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1129",
+    "stem": "电力职工应通过学习外国经验来提升职业道德水平。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1130",
+    "stem": "劳动精神的历史性体现在其随时代发展而变化。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1131",
+    "stem": "党的“四个自信”包括制度自信、理论自信、道路自信、文化自信。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1132",
+    "stem": "电力职工践行职业道德的根本出发点是满足人民对电力的需求。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1133",
+    "stem": "中华民族优秀传统文化的“五个突出特性”包括排他性。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1134",
+    "stem": "创新是推动电力行业发展的第一动力。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1135",
+    "stem": "爱岗敬业要求职工不得跳槽。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1136",
+    "stem": "创新是指技术突破，与思维方式无关。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1137",
+    "stem": "“细节决定成败”是严谨工作作风的重要体现。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1138",
+    "stem": "道德对社会和谐的促进作用体现在减少冲突上。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1139",
+    "stem": "电能的生产、输送和消费是分阶段完成的。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1140",
+    "stem": "电力行业的基础支撑性决定了其必须满足社会用电需求。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1141",
+    "stem": "构建新型电力系统是为了延缓能源转型。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1142",
+    "stem": "电力行业的职业道德要求与其他行业相同。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1143",
+    "stem": "资源密集型特征强调电力行业需要大量资金和技术。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1144",
+    "stem": "电力行业的生产关联性要求发电、输电、配电各环节高度协调。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1145",
+    "stem": "电力行业的社会公益性要求企业优先追求经济利益。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1146",
+    "stem": "电力行业可以大规模储存电能。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1147",
+    "stem": "道德规范与法律标准一致。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1148",
+    "stem": "安全生产责任制强调隐患可控。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1149",
+    "stem": "电力职工不可以随意浪费资源。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1150",
+    "stem": "“保护环境”是电力职业守则的一部分。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1151",
+    "stem": "安全生产方针的核心是事后及时处理。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1152",
+    "stem": "电力行业需考虑新技术应用。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1153",
+    "stem": "职工应严格遵守企业规章制度。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1154",
+    "stem": "“诚实守信”包括反对工作松懈。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1155",
+    "stem": "职业的多样性指同一职业在各行业中的要求不同。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1156",
+    "stem": "经济衰退时期电力行业景气度会上升。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1157",
+    "stem": "《能源法》明确支持可再生能源的开发利用。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1158",
+    "stem": "疫情期间，超过70%的员工体验过居家办公。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1159",
+    "stem": "职业变迁不需要员工调整职业规划。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1160",
+    "stem": "全球化导致职业标准趋向统一。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1161",
+    "stem": "推进电力调度运行机制的信息化和智能化建设既可以提高调度效率，也能够优化资源配置。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1162",
+    "stem": "挂牌交易模式包括单边集中挂牌、单边连续挂牌、双边集中挂牌和双边连续挂牌。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1163",
+    "stem": "直流互联的两个交流电网，两个电网的频率可以不相同。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1164",
+    "stem": "对于电力用户的高峰、低谷用电价格比例系数，目前采取政府核定方式。在现货市场连续运行后，仍将继续保留。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1165",
+    "stem": "峰荷定价理论主要适用于需求周期性变化、固定成本高且可变成本的行业，例如电力行业。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1166",
+    "stem": "对于一个省级市场，省级电力调度中心对发电机组下达的调度指令涉及发电计划的执行、维护计划的安排等，包括发电机组负荷分配。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1167",
+    "stem": "集中式全电量现货出清过程，在数学上是混合整数规划的求解过程，经常得不到最优解。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1168",
+    "stem": "在集中式全电量现货出清中，理论上可以对重要输电断面的暂态稳定限额、系统负荷预测、母线负荷预测进行修正。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1169",
+    "stem": "《关于加快建设全国统一电力市场体系的指导意见》，系统规划了今后一个时期中国电力体制改革的使命任务、方向目标和主要举措。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1170",
+    "stem": "非线性定价策略通常是为了增加社会福利，因为它通过为不同消费者提供统一的价格，使资源分配更为高效。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1171",
+    "stem": "消费者剩余是买者的支付意愿碱去卖者的生产成本。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1172",
+    "stem": "对于大多数发电企业来说，发电量始终小于上网电量。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1173",
+    "stem": "对用电负荷而言，容性无功时，其电流的相角超前于电压。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1174",
+    "stem": "长期边际成本曲线LMC是短期边际成本曲线SMC的包给线。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1175",
+    "stem": "对用电负荷而言，当存在感性无功时，其电流的相角超前于电压",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1176",
+    "stem": "平均可变成本曲线AVC的最低点在平均成本曲线AC最低点之后达到。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1177",
+    "stem": "现货市场SCED出清结果，不能引起系统任何输电线路、断面或设备超过热稳定或者静态稳定限额。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1178",
+    "stem": "在我国，标准频率是50HZ，目前各省正常运行的状态下，允许的偏差范围是正负0.5HZ。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1179",
+    "stem": "中枢点电压及联络线功率控制的潮流计算过程中，计算的输出值都需要辅助潮流计算来得到调整量的最终值。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1180",
+    "stem": "短期生产函数用于描述在一定时间内，劳动力和资本固定的情况下，产出与输入之间的关系。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1181",
+    "stem": "目前的碳市场交易和电力市场交易没有直接关联。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1182",
+    "stem": "在边际定价模型下，最后一台被接受的发电机组(即边际机组)的报价即为系统出清价格。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1183",
+    "stem": "从国际上看，存在50HZ和60HZ两种不同的频率标准，两种频率标准的电网不能交流互联。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1184",
+    "stem": "在市场出清以社会福利最大化为目标的前提下，定价和结算机制需要满足参与理性原则，即:结算价对于发电方不低于其报价，对于用户不高于其报价。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1185",
+    "stem": "电力交易中心可以组织风电、光伏企业绿色电量(含绿色证书)的交易。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1186",
+    "stem": "在供需平衡点,需求量与供给量相等，市场达到了均衡。在这一点价格既没有上升，也没有下降的趋势，这一点的价格被称为市场出清价格或市场清除价，意味着所有供给和需求走单都已完成，所有需求者和供给者都得到了满足",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1187",
+    "stem": "根据需求法则，需求是一条向上的曲线;而根据供给法则，供给是一条向下的曲线。一条向上，一条向下，画到一个坐标系中，就会相交，这就是供需平衡。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1188",
+    "stem": "我国省间电力现货市场的雏形是跨区域省间富余可再生能源电力现货交易市场。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1189",
+    "stem": "发电设备的调频可以理解成发电设备的无功出力增减。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1190",
+    "stem": "根据需求理论，一种商品的价格增加，其需求量减少。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1191",
+    "stem": "工商业用户的电费中，功率因数调整系数取决于用户的无功功率大小，居民和农业用户不对功率因数进行考核。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1192",
+    "stem": "我国的电网频率50HZ，折合到常规发电机组每分钟是3000转的转速。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1193",
+    "stem": "在电力系统中，35KV及以下的配电网络采用中性点不接地的运行方式。当发生单相接地故障时，允许非故障相的电压短时升高到线电压水平继续运行。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1194",
+    "stem": "电力系统的输电网络中，电压等级通常分为高压、超高压和特高压。在中国，330kV和500kV的输电线路属于高压输电线路。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1195",
+    "stem": "民法典中的供用电合同内容和零售侧售电合同内容基本一致。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1196",
+    "stem": "电力系统潮流计算中，必须设置，并且只设置一个平衡节点。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1197",
+    "stem": "电价风险的特点包括哪些？",
+    "type": "multiple",
+    "options": [
+      {
+        "id": "A",
+        "text": "显著性"
+      },
+      {
+        "id": "B",
+        "text": "不确定性"
+      },
+      {
+        "id": "C",
+        "text": "影响广泛"
+      },
+      {
+        "id": "D",
+        "text": "传导性"
+      },
+      {
+        "id": "E",
+        "text": "长期性"
+      }
+    ],
+    "answer": [
+      "B",
+      "C",
+      "D",
+      "E"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1198",
+    "stem": "电价风险是指什么？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "电力市场的供需关系"
+      },
+      {
+        "id": "B",
+        "text": "电力市场价格波动导致的损失或收益不确定性"
+      },
+      {
+        "id": "C",
+        "text": "电力企业的收益受电价波动的损失"
+      },
+      {
+        "id": "D",
+        "text": "电价因为政策变动导致的变化"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1199",
+    "stem": "绿电类零售套餐主要提供哪种能源？",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "煤炭发电"
+      },
+      {
+        "id": "B",
+        "text": "风电、太阳能等可再生能源"
+      },
+      {
+        "id": "C",
+        "text": "核能发电"
+      },
+      {
+        "id": "D",
+        "text": "水力发电"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1200",
+    "stem": "电力现货市场发电申报主要是发电厂商参与的市场报价，基本形式是以（）为单位。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "企业"
+      },
+      {
+        "id": "B",
+        "text": "机组"
+      },
+      {
+        "id": "C",
+        "text": "发电集团"
+      },
+      {
+        "id": "D",
+        "text": "区域"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  }
+]

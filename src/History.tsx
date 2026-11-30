@@ -1,0 +1,10 @@
+import type { Bank, State } from './types';
+export function HistoryPage({ bank, state, open }: { bank: Bank; state: State; open: (id: string) => void }) {
+  const records = Object.values(state.records); const attempted = records.filter(r => r.attempts > 0).length;
+  const correct = records.reduce((n, r) => n + r.correct, 0); const wrong = records.reduce((n, r) => n + r.wrong, 0);
+  return <><div className="statistics panel"><div><strong>{attempted}<small> / {bank.questions.length}</small></strong><span>已练题目</span></div><div><strong>{correct + wrong}</strong><span>累计计分作答</span></div><div><strong>{correct + wrong ? `${Math.round(correct / (correct + wrong) * 100)}%` : '—'}</strong><span>累计正确率</span></div><div><strong>{records.filter(r => r.wrong > 0 && !r.mastered).length}</strong><span>待巩固错题</span></div></div>
+    <h2 className="section-title">专题进度</h2><div className="course-progress panel">{bank.courses.map(c => {
+      const qs = bank.questions.filter(q => q.courses.includes(c.number)); const done = qs.filter(q => state.records[q.id]?.attempts > 0).length;
+      return <div className="course-progress-row" key={c.number}><span className="course-number">{String(c.number).padStart(2, '0')}</span><span>{c.name}</span><progress value={done} max={qs.length}/><small>{done} / {qs.length}</small></div>;
+    })}</div><h2 className="section-title">最近练习与测试</h2><div className="history-list panel">{state.history.length ? state.history.map(s => <button key={s.id} className="history-row" onClick={() => open(s.id)}><span><strong>{s.mode === 'exam' ? '模拟测试' : '自主练习'}</strong><small>{new Date(s.created).toLocaleString('zh-CN')}</small></span><span>{s.count} 题 · 已答 {s.result?.answered || 0} 题</span><span>{s.status === 'archived' ? '已归档' : s.result?.score == null ? '不计分' : `${s.result.score}${s.mode === 'exam' ? ' 分' : '% 正确率'}`}</span><span className="accent">查看复盘 →</span></button>) : <div className="empty"><h3>你的学习记录，从第一轮练习开始</h3><p>结束练习或提交测试后，可以在这里复盘。</p></div>}</div><p className="small muted">展示最近 100 轮记录；完整记录可在账号面板中导出。每题按稳定题号保存记录，各专题分别统计进度。</p></>;
+}

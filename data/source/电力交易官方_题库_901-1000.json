@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "power-0901",
+    "stem": "推算省内预出清价格之后，综合考虑市场的供需状况、市场参与者的行为以及市场的外部环境因素，了解省内、省间电力供需关系，为发电侧是否参与省间现货市场或省内实时现货市场提供参考依据。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0902",
+    "stem": "可以利用历史数据、天气信息、用户用电特性等多重因素，采用先进的预测技术提高预测精度。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0903",
+    "stem": "现货市场价格波动与对应区域供需关系、主体报价策略调整及线路阻塞等因素相关。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0904",
+    "stem": "制定报价方案前应及时了解设备健康情况，确认是否存在影响机组出力的缺陷，避免申报出力超出机组可调出力上下限，造成限高或限低考核。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0905",
+    "stem": "制定机组报价方案时，应结合电价预测情况，合理细分机组运行负荷段，每个负荷段的报价应结合机组边际成本及运行物理约束，使机组实际运行曲线在满足经济性的情况下，可以超过物理约束条件。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0906",
+    "stem": "基于市场均衡的现货价格预测模型通过考虑市场供需关系和市场规则来预测现货电价，在市场结构稳定、供需关系明确、市场信息披露完善、参与市场主体较少的情况下适用性较高。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0907",
+    "stem": "实时现货出清与日前现货出清最大的不同是在于其没有SCED，不仅因为SCED计算比较复杂，耗时较长。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0908",
+    "stem": "SCUC/SCED考虑的系统平衡约束是指保证各时段内总发电功率能够满足总负荷要求",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0909",
+    "stem": "电力现货市场出清的目标发电侧效益最大化。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0910",
+    "stem": "煤电机组的固定成本不随产量变化而变化，因此在制定电力现货市场交易策略时，通常不直接考虑固定成本。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0911",
+    "stem": "发电企业的最优现货报价策略是按边际成本竞价。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0912",
+    "stem": "边际燃料消耗=（额定容量总燃料消耗-50%出力总燃料消耗）/（额定容量-50%出力）；",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0913",
+    "stem": "现阶段，我国第一批现货试点省份机组固定成本主要考虑机组的固定资产折旧费用。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0914",
+    "stem": "系统备用容量的充足性信息对于评估实时市场的电价波动风险没有意义。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0915",
+    "stem": "电力交易员无法通过电力交易平台实时查询其他交易员的交易策略和持仓情况。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0916",
+    "stem": "分时价格趋势的分析可以仅依靠当前周期的负荷预测，无需考虑历史负荷数据的季节性波动。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0917",
+    "stem": "现货市场的D-1日披露信息通常包括历史交易数据和价格走势。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0918",
+    "stem": "按照《电力现货市场基本规则（试行）》，电力现货市场转入正式运行后，要实施市场监管和市场监测，有具备开展现货市场体系第三方校验的条件。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0919",
+    "stem": "按照《电力现货市场基本规则（试行）》，电力现货市场转入正式运行前，不用再次开展技术支持系统第三方检测。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0920",
+    "stem": "根据《电力市场监管办法》（国家发展改革委员会2024年第18号令），市场运营机构可作出中止电力市场的决定。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0921",
+    "stem": "交易结果披露的内容包括市场主体的商业秘密。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0922",
+    "stem": "交易结果分析可以帮助市场主体优化交易策略。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0923",
+    "stem": "经营主体对计划偏差、执行偏差及偏差责任认定提出异议时，可向电力调度机构提出申诉。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0924",
+    "stem": "在现货模式下，发电侧的日前市场偏差结算的计算依据是实时市场出清电量与中长期合约电量的差额。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0925",
+    "stem": "在现货模式下，用户侧的实时市场偏差电费计算依据是用户实际分时用电量与中长期市场申报的分时电量的差额。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0926",
+    "stem": "中长期交易结算中，用户侧的中长期合约电能量电费计算方式是按照合同电量和电价计算。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0927",
+    "stem": "在现货模式下，发电侧的日前市场偏差结算的计算依据是日前市场出清电量与中长期合约电量的差额。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0928",
+    "stem": "在现货模式下，用户侧电能量电费支出仅包括中长期合约电能量电费、日前市场偏差电能量电费。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0929",
+    "stem": "中长期交易结算中，合同偏差电量的处理方式包括预挂牌月平衡偏差方式、等比例调整方式和滚动调整方式。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0930",
+    "stem": "在现货模式下，市场主体采用的结算模式为月结年清。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0931",
+    "stem": "在非现货模式下，中长期交易的电费结算周期主要为按月结算。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0932",
+    "stem": "绿电交易的特点是“证电分离”。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0933",
+    "stem": "绿证是国家对发电企业每KWh可再生能源上网电量颁发的具有唯一代码标识的电子凭证。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0934",
+    "stem": "新能源绿色电力证书简称绿证。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0935",
+    "stem": "符合要求的风电未完成建档立卡前可以参与绿色电力交易。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0936",
+    "stem": "电力中长期交易的品种主要有电能量交易、合同转让交易、输电权交易、容量交易等。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0937",
+    "stem": "对于定期开市和连续开市的交易，交易公告应当提前至少2个工作日发布。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0938",
+    "stem": "电力集中交易中，发电企业不可作为售方申报。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0939",
+    "stem": "中长期交易中双边合同在双边交易申报截止时间前均可提交或者修改。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0940",
+    "stem": "在优先安排优先发电合同输电容量的前提下，鼓励发电企业、电力用户、售电公司利用剩余输电容量直接进行跨区跨省交易。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0941",
+    "stem": "除电网安全约束外，不得限制发电企业在自身发电能力范围内的交易电量申报;发电权交易、合同转让交易应当遵循购售双方的意愿，不得人为设置条件。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0942",
+    "stem": "电力用户和售电公司在单笔电力交易中的售电量不得超过其购入电能量的净值（指多次购入、售出相互抵消后的净购电量）。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0943",
+    "stem": "滚动撮合交易可采用滚动报价、撮合成交的价格形成机制。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0944",
+    "stem": "挂牌交易采用一方挂牌、摘牌成交的价格形成机制。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0945",
+    "stem": "集中竞价交易中，为避免市场操纵以及恶性竞争，可对报价或者出清价格设置上、下限。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0946",
+    "stem": "双边交易中，为避免市场操纵以及恶性竞争，可对报价或者出清价格设置上、下限。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0947",
+    "stem": "交易申报中，可以对于特定市场主体制定具体的申报限额",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0948",
+    "stem": "全省统一的合同分解标准等值曲线必须在事前公告",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0949",
+    "stem": "在长周期的交易组织中，发电侧经常出现一个并网点下的机组组合交易。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0950",
+    "stem": "在中长期绿电交易中，可以限定发电侧的特定准入对象。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0951",
+    "stem": "中长期交易中，对定期开市的交易，可以随时公告开市。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0952",
+    "stem": "交易规则是国家和地方政府为了实现电力市场化改革的目标而制定和发布的、有具有法律效力的规范性文件。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0953",
+    "stem": "电力市场政策文件层级一般分为法律、行政法规、部门规章、规范性文件等。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0954",
+    "stem": "比较政策文件的变化和差异，有助于把握政策文件的指导思想和发展脉络，根据变化条款更好理解新政策的优化举措。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0955",
+    "stem": "阅读政策文件，要把握总体框架、主要内容、有逻辑关系、保障体系等，明确政策文件的类型和层级。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0956",
+    "stem": "国家层面的交易规则出台后，因各省电力市场发展程度、运营状况不同，为确保规则有效落地实施，一般来说，各省会在满足国家相关要求基础上，结合本省实际进一步制定各省交易规则或细则，",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0957",
+    "stem": "对省级市场的交易规则，应了解省间市场运营现状、现行交易规则，有助于更好理解规则制定意图。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0958",
+    "stem": "解读电力市场政策文件，首先要分析政策文件的背景和目的。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0959",
+    "stem": "政策文件的类型和层级决定了政策文件的权威性和适用范围。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0960",
+    "stem": "了解规则制定背后的政策驱动因素对于理解规则细节具有重要意义，了解制定规则的目的有助于理解规则的设计思路。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0961",
+    "stem": "电力交易规则是电力市场运行的基石，它规定了市场参与者的权利和义务，影响着电力资源的优化配置和电价的形成。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0962",
+    "stem": "电力市场运行基本规则是针对中长期交易出台的全面性总体准则。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0963",
+    "stem": "电力市场的市场准入与退出机制是保障市场公平竞争和高效运行的重要手段。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0964",
+    "stem": "通过精读规则条款提取关键信息，能有效帮助市场参与者做出清晰判断。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0965",
+    "stem": "交易规则印发是对过去规则执行情况的总结与反馈，通过结合当下政策导向对比交易规则，有助于更好的理解和执行交易规则。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0966",
+    "stem": "电子签章的管理涉及存储、备份、更新、撤销和权限控制等方面，需要确保签章的安全性和合法性。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0967",
+    "stem": "账号权限变更可能由多种原因引起，包括岗位调整、职责扩展、临时任务、安全考虑等。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0968",
+    "stem": "账号权限设置是确保账号只能访问和操作其被授权资源的关键环节，通常采用基于角色的访问控制方法。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0969",
+    "stem": "经营主体的注册登记和交易资质审核是电力市场准入管理的重要环节，需要收集和审核经营主体的相关资料。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0970",
+    "stem": "预测市场运行和分析市场动态不是电力交易人员的重要职责，可以由其他部门代为完成。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0971",
+    "stem": "电力交易人员在组织与协调过程中需要密切关注市场动态，及时调整交易策略，以最大化经营主体的利益。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0972",
+    "stem": "加强对市场主体披露信息的管理，切实落实交易机构总体负责信息披露实施的职责。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0973",
+    "stem": "对未按要求及时披露、变更或者披露虚假信息、误导性陈述或者重大遗漏，市场成员，一年之内出现上述情形二次以上的，各单位可对其采取警示提醒、约谈、通报、上报监管机构。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0974",
+    "stem": "对社会公众、市场成员提出的披露信息异议，由电力交易中心组织相关信息披露主体解释、说明或者提供相关资料。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0975",
+    "stem": "信息披露平台原则上以电力交易机构现有信息平台为基础。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0976",
+    "stem": "市场竞争所需信息应当充分披露，信息披露主体对其提供信息的真实性、准确性、及时性负责。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0977",
+    "stem": "价差分成套餐中，零售用户电费计算包含输配电价、政府性基金及附加等。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0978",
+    "stem": "售电公司有隐瞒有关情况或者以提供虚假申请材料等方式违法违规进入市场，且拒不整改的，不会启动强制退出程序。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0979",
+    "stem": "售电公司与零售用户约定各时段用电电价与售电公司各时段批发侧交易基准均价联动分成的套餐是价差分成。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0980",
+    "stem": "售电公司参与批发和（或）零售市场交易前，提交履约保函、履约保证保险等履约保障凭证的额度，只需按照过去12个月批发市场交易总电量，按标准不低于0.8分/千瓦时的金额缴纳。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0981",
+    "stem": "退出市场的市场主体，履行或者处理完成交易合同有关事项后，无需予以注销。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0982",
+    "stem": "电力用户发生用电类别、用电户号变化等情况时，只需在电网企业办理变更，无需在电力交易机构办理注册信息变更手续。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0983",
+    "stem": "市场主体注册信息发生重大变化，如市场主体类别、法人、业务范围、公司主要股东等，无需再次予以承诺、公示。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0984",
+    "stem": "企事业单位、机关团体等办理注册手续时，无需提供单位和名称、法人代表、联系方式等信息。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0985",
+    "stem": "参与批发交易的市场主体，无需办理数字安全证书或者采取同等安全等级的身份认证手段。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0986",
+    "stem": "内蒙古西部地区市场主体登录广州电力交易中心交易平台参与省间中长期交易。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0987",
+    "stem": "挂牌交易中，市场主体可在任意时间内将购电或售电信息挂牌。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0988",
+    "stem": "省间电力市场的电力中长期交易尚未实现按工作日连续开市。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0989",
+    "stem": "集中交易包括集中竞价交易、滚动撮合交易和双边协商交易三种形式。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0990",
+    "stem": "电力中长期集中交易需经电力调度机构安全校核。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0991",
+    "stem": "售电公司或批发用户可以将存量合同电量转让给批发市场的其他发电侧市场主体。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0992",
+    "stem": "月内（多日）电量交易以当月所有天数的电量或者特定天数的电量作为交易标的物。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0993",
+    "stem": "参与绿色电力交易的经营主体包括发电企业、电力交易机构、电力用户、售电公司。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0994",
+    "stem": "影响用电侧负荷预测的因素非常多。但每个因素在不同的季节、用电企业行业环境基本相同。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0995",
+    "stem": "作为风电、光伏电厂等新能源企业，负荷预测依赖大量的气象条件。因此需要有专业的数据接口提供，提供及时、准确和完整的数据服务。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0996",
+    "stem": "售电公司获得电力用户的历史用电量无须用户授权。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0997",
+    "stem": "售电公司需要了解本省市场（含分区）标准等值负荷曲线的形状。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0998",
+    "stem": "在现货市场存在价格分区的情况，售电公司需要掌握每个分区中其签约的每个用户的电力、电量情况。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-0999",
+    "stem": "售电公司完全不需要掌握用电电力或电量占本售电企业总电力电量超过10%的用户生产情况；",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1000",
+    "stem": "对于一个售电公司来说，要分清楚在未来一个具体时间每个签约的电力用户具体的电力电量是一件非常困难的事情。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  }
+]

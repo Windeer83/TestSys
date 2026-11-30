@@ -1,0 +1,1902 @@
+[
+  {
+    "id": "power-1001",
+    "stem": "对于城市垃圾焚烧电厂，由于其发电容量占系统总量比例很大，可以用历史数据结合城市规划做发电预测。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1002",
+    "stem": "对于可再生能源机组，包括风电、太阳能以及水电等，对天气预测数据的依赖占主导地位，这部分发电企业，只需要结合天气情况即可进行可发电能力的综合判断。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1003",
+    "stem": "常见的煤煤发电企业，影响其运营价格的最大成本是一次能源(煤炭、天然气)的价格。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1004",
+    "stem": "发电设备利用率是指在考虑需要满足系统用电人负荷变化调节基础上，发电设备可能的利用率。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1005",
+    "stem": "通过电力交易平台查询政策规则，应从首页“信息披露”模块进入。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1006",
+    "stem": "通过政府部门(NS)官方网站查询政策文件，通常可以在“互动交流”栏中查询到。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1007",
+    "stem": "获取政策、规则的渠道主要包括国家、区域和地方相关职能部门、相关机构的官方网站、微信公众号等汇道。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1008",
+    "stem": "国家电网区域400统一电力交易服务热线主要受理客户关于省(自治区、直辖市)内交易规则、市场准入、交易组织、交易合同、交易结算、信息披露、平台应用等涉及电力交易方面咨询、投诉、举报、意见等业务。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1009",
+    "stem": "电力交易中心官方网站，电力市场相关的交易规则可在网站内“市场服务”一“业务介绍”一“交易规则”中查询到。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1010",
+    "stem": "电力交易规则包括由国家部委制定的基本规则，以及各区域(省)制定的针对特定区域、特定交易品种的各类交易规则。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1011",
+    "stem": "各省电力交易平台均具备电力交易政策规则查询功能。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1012",
+    "stem": "通过政府部门官方网站查询政策文件，只能通过站内政策发布板块查询。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1013",
+    "stem": "政策文件指由国家相关职能部门制走的重要指导文件。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1014",
+    "stem": "微信公众号不是主流媒体，因此不能通过国家能源局官方微信公众号获取交易规则。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1015",
+    "stem": "各级电力交易大厅为市场主体提供服务，包括开展市场注册、合同签订、交易结算等交易业务受理等。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1016",
+    "stem": "国家电网区域400统一电力交易服务热线电话是400895598。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1017",
+    "stem": "国家电网区域400统一电力交易服务热线，依括国网客服中心95598服务体系架构，结合国家相关政策要求和国网供区内交易中心编制了电力交易知识库，为电力交易市场主体及其相关方提供优质的电力市场咨询服务。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1018",
+    "stem": "交易机构通常为市场主体咨询市场交易业务提供如下三种方式:电力交易服务热线、电力交易大厅、交易机构联络方式。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1019",
+    "stem": "打开“e-交易”app后，就可以通过信息披露板块查询交易规则。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1020",
+    "stem": "“e-交易”app是广州电力交易中心有限公司推出的一款电力综合服务移动应用，致力于为电力用户提供优质高效的电力交易相关服务。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1021",
+    "stem": "400热线号码的服务原则是“一对外、一号通答”。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1022",
+    "stem": "售电公司注册时，从业人员要求拥有15名及以上具有劳动关系的全职专业人员。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1023",
+    "stem": "电力市场售电企业的合法主体是的是按照《中华人民共和国公司法》进行工商注册，有有独立法人资格的售电公司",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1024",
+    "stem": "电力市场主体的准入步贞是“一承诺，一公示，一注册，一备案。”",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1025",
+    "stem": "直接珍与批发市场交易的用户在新一代电力交易平台注册过程中，填写其本信息时需勾选“注册成直接交易用户”。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1026",
+    "stem": "办理售电详项业务的发电企业，应当分别以发电企业和售电公司的市场主体类别进行注册。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1027",
+    "stem": "在跨区跨省交易中，国调中心及各网调直调发电企业在北京电力交易中心注册。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1028",
+    "stem": "发电企业的机组信息变更，不涉及物理运行敬数信息的，由发电企业向电力交易机构提供。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1029",
+    "stem": "市场主体注册申请提交成功后，由交易中心开展注册审核，点击《查看状态》，可查看注册申请受理审核进度，审核完成后反馈结果及相关处理意见。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1030",
+    "stem": "售电公司在进行市场准入时，必须提交公司和名称作为审核内容之一。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1031",
+    "stem": "售电公司如果被发现提供虚假材料进入市场，但已进行了整改，就不会启动强制退出程序。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1032",
+    "stem": "市场运营机构在审核市场主体资质时，不需要与市场主体进行任何沟通或现场考察。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1033",
+    "stem": "发电企业可以登录电力交易平台，按相关政策规定填报详细注册信息，电力交易机构受理其注册申请，对其注册资料进行完整性审查，无问题后，生效其注册申请。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1034",
+    "stem": "公开信息是指向社会公众披露的信息。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1035",
+    "stem": "信息披露主体可自行选择信息格式通过信息披露平台向电力交易机构提供。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1036",
+    "stem": "社会公众信息是指向社会公众披露的信息。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1037",
+    "stem": "电力用户应当披需的公开信息包括用户类别、接入地区、年用电量、用电电有压等级、供电方式、自备电源(如有)、变计器报装容量以及最大需量等。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1038",
+    "stem": "“交易公告”类信息一般屋于公众信息。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1039",
+    "stem": "信息披露内容包括但不限于市场主体信息、市场运营信息、市场监管信息、市场成员信用信息、电网运行信息等所有可能对市场交易产生较大影响的信息。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1040",
+    "stem": "电力交易机构负责通过信息披露平台向所有市场主体披露相关考核和补偿结果，制定信息披露标准格式，开放数据接。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1041",
+    "stem": "监测市场运行和分析市场动态是电力交易人员的重要职责之一。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1042",
+    "stem": "账号权限设置是确保账号只能访问和操作其被授权资源的关键环节。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1043",
+    "stem": "电网企业电力交易员众与跨省区的电力交易和协调。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1044",
+    "stem": "阁户仅可通过所在省(自治区、直辖市)交易中心联系电话进行业务咨询。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1045",
+    "stem": "交易组织信息包括交易公告、交易过程和交易结果。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1046",
+    "stem": "中长期交易结算按照结算方式可分为电力批发交易结算和电力零售交易结算。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1047",
+    "stem": "开展现货市场的省级市场中，结算时段是指市场进行结算的最小时段，最小时段为小时。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1048",
+    "stem": "某条输电线路出现故障检修，可能会改变区域僻的电力交易流向和报价。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1049",
+    "stem": "苍与电力交易的市场主体在平台上的交易信息屋于商业机密，平台应严格保密，不得向任何第三方透露。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1050",
+    "stem": "通过电力交易平台查询交易规则，可以通过“市场服务”一“政策法规”查询。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1051",
+    "stem": "通过电力交易机构官方网站查询交易规则，可以通过“市场服务”一“政策法规”菜单查询。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1052",
+    "stem": "近年来，人工智能(AI)大模型以其强大的语义理解能力、复杂任务处理能力以及跨领域知识整合能力，逐潮成为一项更为精准的、重要的搜索渠道，所以通过Al搜索的各类信息都是准确的。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1053",
+    "stem": "通过地方经济和信息化厅(委员会)官方网站、微信公众号，可以查询到该地方电力交易规则及政策。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1054",
+    "stem": "获取交易政策、规则的渠道主要包括国家、区域和地方相关职能部门、相关机构的官方网站、微信公众号等渠道。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1055",
+    "stem": "苍与市场化交易需要掌握电价改革相关政策、规则，通过多途径及时收集、获取关键信息，了和解改革发展方i,AMSAesSkike,",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1056",
+    "stem": "400热线号码对于举报类工单，应于30min内派发工单，交易中心在1个工作日内联系客400户，5个工作日内完成回复。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1057",
+    "stem": "400客服团队的服务原则是“一受理、规范服务”。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1058",
+    "stem": "经营主体在获得业务授权后，可使用企业管理员账号将其业务权限的部分或全部授权给其子账号。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1059",
+    "stem": "电子签章生成只需要使用公和钥，不需要私钥。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1060",
+    "stem": "售电公司电力交易员不负责处理客户投诉和咨询。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1061",
+    "stem": "电力市场主体资质管理的主要目的是确保市场主体具备瑚与电力交易的必要条件和能力。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1062",
+    "stem": "发电企业在平台申报的机组出力曲线必须与实际机组运行能力相符，否则将面临处罚。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1063",
+    "stem": "在电力交易平台进行跨省区交易时，无需考虑不同地区的电力市场规则差异。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1064",
+    "stem": "电力用户在平台敬与增量配电业务改革试点项目的电力交易时，其电价计算方式与普通用户相同。hos",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1065",
+    "stem": "发电企业在平台上申报的电量可以超过自身的发电能力，只要后续能完成发电即可。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1066",
+    "stem": "售电公司在平台代理多个电力用户进行交易时，可将所有用户的电量打包统一申报，无需区分用户。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1067",
+    "stem": "电力交易平台允许市场主体使用临时生成的不规范数字证书进行交易操作。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1068",
+    "stem": "电力交易平台中，对于挂牌交易，挂牌方一旦挂出价格和电量,就不能再进行修改。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1069",
+    "stem": "电力交易平台规定，发电企业只能按照平台给定的标准电量套餐进行申报，不能自主设定申报电量。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1070",
+    "stem": "在电力交易平台进行报价时，申报的价格必须是台数，不允许出现小数。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1071",
+    "stem": "电力用户在平台上选择售电公司后，在合同期内不能再更换售电公司。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1072",
+    "stem": "车预测到未来一段时间市场供需比将大幅波动，在没有电价预测的条件下，电力交易报价策略应保持不变。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1073",
+    "stem": "考虑到线路损冰，在跨区域电力交易报价时应适当调整价格。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1074",
+    "stem": "新能源发电在满发状态下，其出力特征与传统火电一致。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1075",
+    "stem": "电源结构多元化有利于增强电力系统应对不同工况的能力，对交易报价有积极意义。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1076",
+    "stem": "工业负荷在用电高峰时段和低谷时段的用电量差异不明星。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1077",
+    "stem": "机组的变动成本是决定其在电力交易中是否珍与报价的关键因素之一。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1078",
+    "stem": "水电受季节和来水情况影响较大，在枯水期其发电出力会降低。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1079",
+    "stem": "市场供需比小于1，表明电力供不应求，发电企业报价可适当提高。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1080",
+    "stem": "机组的固定成本不影响其珍与电力交易的报价下限。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1081",
+    "stem": "电源结构中，火电占比越高，电力供应的稳定性通常相对越强。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1082",
+    "stem": "发电企业在进行机组检修及设备改造计划披露时，可以进行新增、删除、编辑等操作。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1083",
+    "stem": "发电企业在进行电厂机组信息披露时，首次披露需要用户自主进行新增操作。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1084",
+    "stem": "发电企业在查看停复牌历史记录时，可以预览和下载附件信息，但不能查看详细信息。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1085",
+    "stem": "发电企业在进行停复牌申报时，申请自主停牌需要选择停牌日期和复牌日期。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1086",
+    "stem": "发电企业在进行机组信息注册时，可以通过复制已注册机组信息来快速完成类似珍数机组的注册。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1087",
+    "stem": "发电企业在进行基本信息变更时，所有变更都需要交易中心审批。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1088",
+    "stem": "发电企业在查询交易结果时，只能查看自己珍与的交易的无约束成交结果。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1089",
+    "stem": "摘牌方在进行摘牌操作时，可以查看挂牌方的电量和电价信息，但不能查看相关协议文件。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1090",
+    "stem": "发电企业在进行挂牌方挂牌操作时，申报电量和电价必须在规定的限额范围内。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1091",
+    "stem": "双边交易申报中，申报方在首次进入交易序列的申报页面时，需要确认交易承诺书。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1092",
+    "stem": "发电企业在电力交易平台进行交易公告查看时，只能查看本企业珍与的交易序列。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1093",
+    "stem": "市场经营主体披露信息的规则以各地方的电力交易中心制定为主。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1094",
+    "stem": "对于发、售电企业，主要审查其发电设施的技术珍数、环保标准、运行维护能力等。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1095",
+    "stem": "市场力相关风险指的是在电力市场中，某些市场经营主体因其规模、资源控制或信息优势而拥有影响市场价格和交易条件的能力。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1096",
+    "stem": "等报价串谋有具有报价相似、报价改变同步和易高价中标等特点。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1097",
+    "stem": "为了应对煤料成本带来的电价风险，发电企业通常会采取多种策隐，如多元化煤料来源、签订长期煤料供应合同、使用金融衍生品进行风险对冲等。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "A"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1098",
+    "stem": "电力交易机构认古市场经营主体不良(负面)行为情节严重、对市场造成较大不良影响的，可对实施不良行为的市场经营主体采取书面警示。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1099",
+    "stem": "信用评级是电力市场信用风险管理的核心工具，它通过量化的方式评估市场经营主体的信用状况。并且信用评级业务是每个交易中心独立开展，不存在第三方开展的情况。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  },
+  {
+    "id": "power-1100",
+    "stem": "全社会、全行业、产业链全流程的信用数据不流通也可以对信用风险进行预警和评估。",
+    "type": "single",
+    "options": [
+      {
+        "id": "A",
+        "text": "正确"
+      },
+      {
+        "id": "B",
+        "text": "错误"
+      }
+    ],
+    "answer": [
+      "B"
+    ],
+    "knowledgePoint": "电力交易官方"
+  }
+]

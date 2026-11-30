@@ -1,0 +1,17 @@
+{
+  "name": "power-carbon-study",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=24.0.0" },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env server/index.mjs --dev",
+    "build": "tsc -b && vite build",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "bank:prepare": "python scripts/prepare-bank.py",
+    "backup": "node --env-file-if-exists=.env scripts/backup.mjs"
+  },
+  "dependencies": { "express": "^5.1.0", "react": "^19.0.0", "react-dom": "^19.0.0", "lucide-react": "^0.468.0" },
+  "devDependencies": { "@types/react": "^19.0.10", "@types/react-dom": "^19.0.4", "@vitejs/plugin-react": "^4.3.4", "typescript": "^5.8.2", "vite": "^6.2.1", "playwright": "^1.56.0" }
+}

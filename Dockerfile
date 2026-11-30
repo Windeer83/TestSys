@@ -1,38 +1,22 @@
-FROM node:18-alpine AS frontend-build
-WORKDIR /app/frontend
-
-COPY frontend/package.json frontend/package-lock.json ./
+FROM node:24-bookworm-slim AS build
+WORKDIR /app
+COPY package*.json ./
 RUN npm ci
-
-COPY frontend ./
-ENV VITE_API_BASE_URL=/api
+COPY index.html tsconfig.json vite.config.ts ./
+COPY src ./src
 RUN npm run build
 
-FROM node:18-alpine AS backend-build
-WORKDIR /app/backend
-
-COPY backend/package.json backend/package-lock.json ./
-RUN npm ci
-
-COPY backend ./
-ENV DATABASE_URL="postgresql://user:password@localhost:5432/db?schema=public"
-RUN npm run prisma:generate && npm run build
-
-FROM node:18-alpine AS runtime
-WORKDIR /app/backend
-
-ENV NODE_ENV=production
-ENV PORT=3000
-ENV HOST=0.0.0.0
-
-COPY --from=backend-build /app/backend/dist ./dist
-COPY --from=backend-build /app/backend/node_modules ./node_modules
-COPY --from=backend-build /app/backend/package.json ./package.json
-COPY --from=backend-build /app/backend/prisma ./prisma
-COPY --from=frontend-build /app/frontend/dist ./public
-COPY entrypoint.sh /app/entrypoint.sh
-
-RUN chmod +x /app/entrypoint.sh
-
-EXPOSE 3000
-CMD ["/app/entrypoint.sh"]
+FROM node:24-bookworm-slim
+ENV NODE_ENV=production HOST=0.0.0.0 PORT=4317 DB_PATH=/app/runtime/study.sqlite
+WORKDIR /app
+COPY package*.json ./
+RUN npm ci --omit=dev && mkdir /app/runtime && chown node:node /app/runtime
+COPY --from=build /app/dist ./dist
+COPY server ./server
+COPY scripts/backup.mjs ./scripts/backup.mjs
+COPY data/bank.json ./data/bank.json
+USER node
+VOLUME ["/app/runtime"]
+EXPOSE 4317
+HEALTHCHECK --interval=30s --timeout=5s CMD node -e "fetch('http://127.0.0.1:4317/api/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"
+CMD ["node","server/index.mjs"]

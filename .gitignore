@@ -33,3 +33,9 @@ Thumbs.db
 
 sealos_project_transfer.tar
 hello_world.js
+runtime/
+backups/
+*.sqlite
+*.sqlite-*
+.codex_work/
+deploy/private/
