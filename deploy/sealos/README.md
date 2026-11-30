@@ -1,6 +1,8 @@
 # Sealos 新应用
 
-应用 `power-carbon-study`，空间 `ns-1cqo7ki6`。访问地址及最终镜像见 `deployment-result.json`（实际部署验证后生成）。
+应用 `power-carbon-study`，空间 `ns-1cqo7ki6`。公网地址：https://kgygjwxiowlc.sealoshzh.site 。最终镜像与验证记录见 `deployment-result.json`。
+
+2026-11-30 上线验证通过：2548题及解析、10项自动测试、12项公网浏览器流程；重建容器后数据库指纹不变，登录和学习记录保留。测试账号已清理。
 
 ## 运行配置
 

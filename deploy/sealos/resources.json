@@ -1,0 +1,255 @@
+{
+  "apiVersion": "v1",
+  "kind": "List",
+  "items": [
+    {
+      "apiVersion": "apps/v1",
+      "kind": "StatefulSet",
+      "metadata": {
+        "name": "power-carbon-study",
+        "namespace": "ns-1cqo7ki6",
+        "labels": {
+          "app": "power-carbon-study",
+          "cloud.sealos.io/app-deploy-manager": "power-carbon-study"
+        },
+        "annotations": {
+          "deploy.cloud.sealos.io/minReplicas": "1",
+          "deploy.cloud.sealos.io/maxReplicas": "1",
+          "deploy.cloud.sealos.io/resize": "1Gi",
+          "originImageName": "ghcr.io/windeer83/testsys:power-carbon-7e75e624460af5d2d8aacd43dfb88159617dc263"
+        }
+      },
+      "spec": {
+        "replicas": 1,
+        "serviceName": "power-carbon-study-4317",
+        "selector": {
+          "matchLabels": {
+            "app": "power-carbon-study"
+          }
+        },
+        "template": {
+          "metadata": {
+            "labels": {
+              "app": "power-carbon-study"
+            }
+          },
+          "spec": {
+            "automountServiceAccountToken": false,
+            "securityContext": {
+              "runAsUser": 1000,
+              "runAsGroup": 1000,
+              "fsGroup": 1000
+            },
+            "terminationGracePeriodSeconds": 15,
+            "containers": [
+              {
+                "name": "power-carbon-study",
+                "image": "ghcr.io/windeer83/testsys:power-carbon-7e75e624460af5d2d8aacd43dfb88159617dc263",
+                "imagePullPolicy": "Always",
+                "ports": [
+                  {
+                    "name": "http",
+                    "containerPort": 4317
+                  }
+                ],
+                "env": [
+                  {
+                    "name": "NODE_ENV",
+                    "value": "production"
+                  },
+                  {
+                    "name": "HOST",
+                    "value": "0.0.0.0"
+                  },
+                  {
+                    "name": "PORT",
+                    "value": "4317"
+                  },
+                  {
+                    "name": "DB_PATH",
+                    "value": "/app/runtime/study.sqlite"
+                  },
+                  {
+                    "name": "SECURE_COOKIES",
+                    "value": "1"
+                  },
+                  {
+                    "name": "TRUST_PROXY_HOPS",
+                    "value": "1"
+                  },
+                  {
+                    "name": "AUTO_BACKUP",
+                    "value": "1"
+                  },
+                  {
+                    "name": "ADMIN_USERNAME",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "power-carbon-study-admin",
+                        "key": "username"
+                      }
+                    }
+                  },
+                  {
+                    "name": "ADMIN_PASSWORD",
+                    "valueFrom": {
+                      "secretKeyRef": {
+                        "name": "power-carbon-study-admin",
+                        "key": "password"
+                      }
+                    }
+                  }
+                ],
+                "resources": {
+                  "limits": {
+                    "cpu": "200m",
+                    "memory": "512Mi"
+                  },
+                  "requests": {
+                    "cpu": "20m",
+                    "memory": "51Mi"
+                  }
+                },
+                "volumeMounts": [
+                  {
+                    "name": "data",
+                    "mountPath": "/app/runtime"
+                  }
+                ],
+                "startupProbe": {
+                  "httpGet": {
+                    "path": "/api/health",
+                    "port": 4317
+                  },
+                  "periodSeconds": 5,
+                  "failureThreshold": 30
+                },
+                "readinessProbe": {
+                  "httpGet": {
+                    "path": "/api/health",
+                    "port": 4317
+                  },
+                  "periodSeconds": 10,
+                  "timeoutSeconds": 3
+                },
+                "livenessProbe": {
+                  "httpGet": {
+                    "path": "/api/health",
+                    "port": 4317
+                  },
+                  "periodSeconds": 30,
+                  "timeoutSeconds": 5
+                }
+              }
+            ]
+          }
+        },
+        "volumeClaimTemplates": [
+          {
+            "metadata": {
+              "name": "data",
+              "annotations": {
+                "path": "/app/runtime",
+                "value": "1Gi"
+              }
+            },
+            "spec": {
+              "accessModes": [
+                "ReadWriteOnce"
+              ],
+              "storageClassName": "openebs-lvmpv",
+              "resources": {
+                "requests": {
+                  "storage": "1Gi"
+                }
+              },
+              "volumeMode": "Filesystem"
+            }
+          }
+        ],
+        "persistentVolumeClaimRetentionPolicy": {
+          "whenDeleted": "Retain",
+          "whenScaled": "Retain"
+        },
+        "updateStrategy": {
+          "type": "RollingUpdate"
+        },
+        "revisionHistoryLimit": 2
+      }
+    },
+    {
+      "apiVersion": "v1",
+      "kind": "Service",
+      "metadata": {
+        "name": "power-carbon-study-4317",
+        "namespace": "ns-1cqo7ki6",
+        "labels": {
+          "app": "power-carbon-study",
+          "cloud.sealos.io/app-deploy-manager": "power-carbon-study"
+        }
+      },
+      "spec": {
+        "type": "ClusterIP",
+        "selector": {
+          "app": "power-carbon-study"
+        },
+        "ports": [
+          {
+            "name": "http",
+            "port": 4317,
+            "targetPort": 4317
+          }
+        ]
+      }
+    },
+    {
+      "apiVersion": "networking.k8s.io/v1",
+      "kind": "Ingress",
+      "metadata": {
+        "name": "power-carbon-study-network",
+        "namespace": "ns-1cqo7ki6",
+        "labels": {
+          "app": "power-carbon-study",
+          "cloud.sealos.io/app-deploy-manager": "power-carbon-study",
+          "cloud.sealos.io/app-deploy-manager-domain": "kgygjwxiowlc"
+        },
+        "annotations": {
+          "kubernetes.io/ingress.class": "nginx",
+          "nginx.ingress.kubernetes.io/backend-protocol": "HTTP",
+          "nginx.ingress.kubernetes.io/proxy-body-size": "10m"
+        }
+      },
+      "spec": {
+        "tls": [
+          {
+            "hosts": [
+              "kgygjwxiowlc.sealoshzh.site"
+            ],
+            "secretName": "wildcard-cert"
+          }
+        ],
+        "rules": [
+          {
+            "host": "kgygjwxiowlc.sealoshzh.site",
+            "http": {
+              "paths": [
+                {
+                  "path": "/",
+                  "pathType": "Prefix",
+                  "backend": {
+                    "service": {
+                      "name": "power-carbon-study-4317",
+                      "port": {
+                        "number": 4317
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

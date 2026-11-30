@@ -1,5 +1,7 @@
 # 电力交易与碳管理练习册
 
+公网地址：**https://kgygjwxiowlc.sealoshzh.site**。
+
 参考党课练习册升级，采用 Node.js 24 + React + SQLite。一个应用同时提供网页、账号接口和学习记录存储，无需单独创建数据库。
 
 ## 题库

@@ -1,0 +1,51 @@
+{
+  "deployedAt": "2026-11-30T01:53:58.019Z",
+  "url": "https://kgygjwxiowlc.sealoshzh.site",
+  "application": "power-carbon-study",
+  "namespace": "ns-1cqo7ki6",
+  "sourceCommit": "7e75e624460af5d2d8aacd43dfb88159617dc263",
+  "image": "ghcr.io/windeer83/testsys:power-carbon-7e75e624460af5d2d8aacd43dfb88159617dc263",
+  "imageDigest": "sha256:4245c2f5af3823276704b7b5b14062af1cd5d31425fd778f182cd7d5a36be5d9",
+  "build": "https://github.com/Windeer83/TestSys/actions/runs/46337153514",
+  "resources": {
+    "replicas": 1,
+    "cpu": "200m",
+    "memory": "512Mi",
+    "storage": "1Gi",
+    "storageClass": "openebs-lvmpv",
+    "volume": "data-power-carbon-study-0",
+    "mount": "/app/runtime"
+  },
+  "bank": {
+    "total": 2548,
+    "power": 1196,
+    "carbon": 1352,
+    "explained": 2548,
+    "questionIssues": 74,
+    "scoredQuestions": 2474,
+    "missingPowerIds": [
+      "power-0200",
+      "power-0350",
+      "power-0352",
+      "power-0757"
+    ],
+    "sourceVersion": "2026-11-30-fd12af707557"
+  },
+  "verification": {
+    "unitTests": 10,
+    "browserFlows": 12,
+    "viewports": [
+      320,
+      390,
+      768,
+      1024,
+      1440
+    ],
+    "consoleErrors": 0,
+    "restartDataFingerprintUnchanged": true,
+    "persistentLoginAfterRestart": true,
+    "sqliteIntegrity": "ok",
+    "testAccountsCleaned": true
+  },
+  "backup": "/app/runtime/backups/release-2026-11-30.sqlite"
+}
